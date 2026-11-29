@@ -4,5 +4,6 @@
   "accentColor": "#b07fe1",
   "monospaceFontFamily": "Cascadia Code",
   "theme": "moonstone",
-  "interfaceFontFamily": "Comic Sans MS"
+  "interfaceFontFamily": "Comic Sans MS",
+  "showRibbon": true
 }
