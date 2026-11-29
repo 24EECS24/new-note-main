@@ -590,3 +590,4 @@ Review history written by Flashcard Studio. One JSON object per line. Do not edi
 {"t":1795774968631,"c":"4qynkg","r":4,"k":0,"n":1,"ivl":8,"li":0,"s":8.3,"d":1,"ms":8451,"dk":"flashcards/积分/积分的概念与性质","f":"0/积分/积分概念与性质(select).md"}
 {"t":1795952538592,"c":"9268wy","r":3,"k":1,"ivl":34,"li":6,"s":36.06,"d":1,"ms":60000,"dk":"flashcards/微分/不定积分","f":"0/微分/不定积分(select).md"}
 {"t":1795952666438,"c":"tvq9wv","r":3,"k":1,"ivl":33,"li":7,"s":36.06,"d":1,"ms":60000,"dk":"flashcards/微分/不定积分","f":"0/微分/不定积分(select).md"}
+{"t":1795952958545,"c":"7dgwcj","r":1,"k":1,"ivl":0.0069,"li":6,"s":1.37,"d":7.03,"ms":60000,"dk":"flashcards/微分/不定积分","f":"0/微分/不定积分(select).md"}
