@@ -6,7 +6,7 @@
   "codeBlockMaxHeight": 600,
   "claimMindmapBlock": true,
   "rememberViewport": true,
-  "outlineOpen": false,
+  "outlineOpen": true,
   "outlineWrap": false,
   "outlineFoldSync": false,
   "toolbarPosition": "bottom",
