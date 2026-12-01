@@ -1742,7 +1742,6 @@ xxxx
 
 已知 $f(x)$ 的一个原函数是 $\ln x$，则 $\displaystyle\int xf'(x)\,dx=$
 ?
-
 ````````col
 ```````col-md
 flexGrow=20
