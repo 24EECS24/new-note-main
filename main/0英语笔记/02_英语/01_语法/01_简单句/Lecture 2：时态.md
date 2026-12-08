@@ -3,8 +3,10 @@ title: Lecture 2：谓语动词的时态
 tags:
   - 英语
   - 谓语动词
-categories: 
+categories:
 date: 2024-02-29
+mindmap: true
+icon: lucide:mindmap-tree
 ---
 ---
 ## 2.1 谓语动词的变化
