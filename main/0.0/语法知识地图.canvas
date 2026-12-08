@@ -1,0 +1,490 @@
+{
+  "nodes": [
+    {
+      "id": "s0",
+      "type": "text",
+      "text": "**长难句（起点）**\n多个句子、多件事\n包含多个限定谓语",
+      "color": "1",
+      "x": 0,
+      "y": 20.0,
+      "width": 340,
+      "height": 120
+    },
+    {
+      "id": "s1",
+      "type": "text",
+      "text": "**第一步：数谓语**\n限定谓语数 = 简单句数\n先排除非谓语，避免误数",
+      "color": "4",
+      "x": 0,
+      "y": 340.0,
+      "width": 340,
+      "height": 120
+    },
+    {
+      "id": "s1_k0",
+      "type": "file",
+      "file": "01_句法与长难句/01_简单句/Lecture 10：非谓语动词.md",
+      "x": 430,
+      "y": 290.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s1_k1",
+      "type": "file",
+      "file": "01_句法与长难句/01_简单句/Lecture 6：谓语动词的变化 - 考察攻略.md",
+      "x": 430,
+      "y": 400.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s2",
+      "type": "text",
+      "text": "**第二步：断开**\n标点 / 连接词 / 分析主谓\n还原每个简单句的边界",
+      "color": "4",
+      "x": 0,
+      "y": 965.0,
+      "width": 340,
+      "height": 120
+    },
+    {
+      "id": "s2_k0",
+      "type": "file",
+      "file": "01_句法与长难句/03_长难句分析/Lecture 18：断开长难句之标点.md",
+      "x": 430,
+      "y": 640.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s2_k1",
+      "type": "file",
+      "file": "01_句法与长难句/03_长难句分析/Lecture 19：断开长难句之连接词.md",
+      "x": 430,
+      "y": 750.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s2_k2",
+      "type": "file",
+      "file": "01_句法与长难句/03_长难句分析/Lecture 20：断开长难句之分析主谓.md",
+      "x": 430,
+      "y": 860.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s2_k3",
+      "type": "file",
+      "file": "01_句法与长难句/02_长难句/Lecture 11：并列句.md",
+      "x": 430,
+      "y": 970.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s2_k4",
+      "type": "file",
+      "file": "01_句法与长难句/02_长难句/Lecture 12：名词性从句.md",
+      "x": 430,
+      "y": 1080.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s2_k5",
+      "type": "file",
+      "file": "01_句法与长难句/02_长难句/Lecture 13：定语从句.md",
+      "x": 430,
+      "y": 1190.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s2_k6",
+      "type": "file",
+      "file": "01_句法与长难句/02_长难句/Lecture 14：状语从句.md",
+      "x": 430,
+      "y": 1300.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s3",
+      "type": "text",
+      "text": "**第三步：特殊结构还原**\n倒装/虚拟/强调/分裂/嵌套/平行\n先还原为正常语序",
+      "color": "4",
+      "x": 0,
+      "y": 1810.0,
+      "width": 340,
+      "height": 120
+    },
+    {
+      "id": "s3_k0",
+      "type": "file",
+      "file": "01_句法与长难句/02_长难句/Lecture 15：虚拟语句.md",
+      "x": 430,
+      "y": 1540.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s3_k1",
+      "type": "file",
+      "file": "01_句法与长难句/02_长难句/Lecture 16：倒装句.md",
+      "x": 430,
+      "y": 1650.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s3_k2",
+      "type": "file",
+      "file": "01_句法与长难句/02_长难句/Lecture 17：强调句.md",
+      "x": 430,
+      "y": 1760.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s3_k3",
+      "type": "file",
+      "file": "01_句法与长难句/03_长难句分析/Lecture 22：分裂结构.md",
+      "x": 430,
+      "y": 1870.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s3_k4",
+      "type": "file",
+      "file": "01_句法与长难句/03_长难句分析/Lecture 23：嵌套结构.md",
+      "x": 430,
+      "y": 1980.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s3_k5",
+      "type": "file",
+      "file": "01_句法与长难句/03_长难句分析/Lecture 24：平行结构.md",
+      "x": 430,
+      "y": 2090.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s4",
+      "type": "text",
+      "text": "**第四步：简化**\n去非核心成分\n留核心：主谓宾表补",
+      "color": "4",
+      "x": 0,
+      "y": 2765.0,
+      "width": 340,
+      "height": 120
+    },
+    {
+      "id": "s4_k0",
+      "type": "file",
+      "file": "01_句法与长难句/03_长难句分析/Lecture 21：简化长难句.md",
+      "x": 430,
+      "y": 2330.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s4_k1",
+      "type": "file",
+      "file": "01_句法与长难句/01_简单句/Lecture 1：简单句的核心构成.md",
+      "x": 430,
+      "y": 2440.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s4_k2",
+      "type": "file",
+      "file": "01_句法与长难句/01_简单句/Lecture 2：时态.md",
+      "x": 430,
+      "y": 2550.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s4_k3",
+      "type": "file",
+      "file": "01_句法与长难句/01_简单句/Lecture 3：情态.md",
+      "x": 430,
+      "y": 2660.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s4_k4",
+      "type": "file",
+      "file": "01_句法与长难句/01_简单句/Lecture 4：被动语态.md",
+      "x": 430,
+      "y": 2770.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s4_k5",
+      "type": "file",
+      "file": "01_句法与长难句/01_简单句/Lecture 5：否定与强调.md",
+      "x": 430,
+      "y": 2880.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s4_k6",
+      "type": "file",
+      "file": "01_句法与长难句/01_简单句/Lecture 7：限定词、形容词与副词.md",
+      "x": 430,
+      "y": 2990.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s4_k7",
+      "type": "file",
+      "file": "01_句法与长难句/01_简单句/Lecture 8：介词短语.md",
+      "x": 430,
+      "y": 3100.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s4_k8",
+      "type": "file",
+      "file": "01_句法与长难句/01_简单句/Lecture 9：同位语与插入语.md",
+      "x": 430,
+      "y": 3210.0,
+      "width": 360,
+      "height": 90
+    },
+    {
+      "id": "s5",
+      "type": "text",
+      "text": "**简单句核心（终点）**\n一个句子、一件事\n谁 + 做什么 + 对象",
+      "color": "5",
+      "x": 0,
+      "y": 3470.0,
+      "width": 340,
+      "height": 120
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_s1_k0",
+      "fromNode": "s1",
+      "toNode": "s1_k0",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s1_k1",
+      "fromNode": "s1",
+      "toNode": "s1_k1",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s2_k0",
+      "fromNode": "s2",
+      "toNode": "s2_k0",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s2_k1",
+      "fromNode": "s2",
+      "toNode": "s2_k1",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s2_k2",
+      "fromNode": "s2",
+      "toNode": "s2_k2",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s2_k3",
+      "fromNode": "s2",
+      "toNode": "s2_k3",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s2_k4",
+      "fromNode": "s2",
+      "toNode": "s2_k4",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s2_k5",
+      "fromNode": "s2",
+      "toNode": "s2_k5",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s2_k6",
+      "fromNode": "s2",
+      "toNode": "s2_k6",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s3_k0",
+      "fromNode": "s3",
+      "toNode": "s3_k0",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s3_k1",
+      "fromNode": "s3",
+      "toNode": "s3_k1",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s3_k2",
+      "fromNode": "s3",
+      "toNode": "s3_k2",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s3_k3",
+      "fromNode": "s3",
+      "toNode": "s3_k3",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s3_k4",
+      "fromNode": "s3",
+      "toNode": "s3_k4",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s3_k5",
+      "fromNode": "s3",
+      "toNode": "s3_k5",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s4_k0",
+      "fromNode": "s4",
+      "toNode": "s4_k0",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s4_k1",
+      "fromNode": "s4",
+      "toNode": "s4_k1",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s4_k2",
+      "fromNode": "s4",
+      "toNode": "s4_k2",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s4_k3",
+      "fromNode": "s4",
+      "toNode": "s4_k3",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s4_k4",
+      "fromNode": "s4",
+      "toNode": "s4_k4",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s4_k5",
+      "fromNode": "s4",
+      "toNode": "s4_k5",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s4_k6",
+      "fromNode": "s4",
+      "toNode": "s4_k6",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s4_k7",
+      "fromNode": "s4",
+      "toNode": "s4_k7",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s4_k8",
+      "fromNode": "s4",
+      "toNode": "s4_k8",
+      "fromSide": "right",
+      "toSide": "left"
+    },
+    {
+      "id": "e_s0_s1",
+      "fromNode": "s0",
+      "toNode": "s1",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "下一步"
+    },
+    {
+      "id": "e_s1_s2",
+      "fromNode": "s1",
+      "toNode": "s2",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "下一步"
+    },
+    {
+      "id": "e_s2_s3",
+      "fromNode": "s2",
+      "toNode": "s3",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "下一步"
+    },
+    {
+      "id": "e_s3_s4",
+      "fromNode": "s3",
+      "toNode": "s4",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "下一步"
+    },
+    {
+      "id": "e_s4_s5",
+      "fromNode": "s4",
+      "toNode": "s5",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "label": "下一步"
+    }
+  ]
+}
