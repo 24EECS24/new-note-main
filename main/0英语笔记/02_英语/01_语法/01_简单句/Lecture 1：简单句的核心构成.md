@@ -3,8 +3,10 @@ title: Lecture 1：语法 - 简单句
 tags:
   - 英语
   - 语法
-categories: 
+categories:
 date: 2024-02-28
+mindmap: true
+icon: lucide:mindmap-tree
 ---
 ## 前言
 + 语法教程文档推荐：[序——我学英语的经验 | 语法俱乐部 (llwslc.github.io)](https://llwslc.github.io/grammar-club/content/Preface.html)
