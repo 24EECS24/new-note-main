@@ -1,3 +1,40 @@
+xxxx
+
+**原题** 
+Some companies have introduced flexible working time with less emphasis on pressure ________ .
+A. and more on efficiency
+B. and more efficiency
+C. than efficiency
+D. than more on efficiency
+
+
+
+?
+
+````````col
+```````col-md
+flexGrow=20
+===
+
+**答案**
+
+```````
+
+```````col-md
+flexGrow=1
+===
+
+
+
+
+
+```````
+````````
+
+
+zzzz
+
+
 
 **原题** 
 Some companies have introduced flexible working time with less emphasis on pressure ________ .
