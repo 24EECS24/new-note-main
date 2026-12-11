@@ -1,12 +1,12 @@
-# 长难句五步分析 · 第3题
 
-原题：Some companies have introduced flexible working time with less emphasis on pressure ________ .
+**原题** 
+Some companies have introduced flexible working time with less emphasis on pressure ________ .
 A. and more on efficiency
 B. and more efficiency
 C. than efficiency
 D. than more on efficiency
 
-答案：D
+**答案** ：D
 
 判定核心：less 是比较级，必须配 than；than 连接的比较两端要词性相同、形式一致。一端是 emphasis on pressure（介词短语），另一端也要是介词短语，即 more on efficiency（省略了 emphasis）。
 
