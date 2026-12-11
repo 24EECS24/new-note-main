@@ -54,8 +54,8 @@ D. than more on efficiency
 
 本题考点在平行结构：less 是比较级，比较两端要词性相同、形式一致。
 
-- 一端：emphasis on pressure（对压力的强调，介词短语 on pressure）
-- 另一端：more on efficiency（= more emphasis on efficiency，对效率的强调，介词短语 on efficiency）
+- 一端：emphasis <span style="background-color:#fff3b0">on pressure</span>（对压力的强调，介词短语 on pressure）
+- 另一端：more <span style="background-color:#fff3b0">on efficiency</span>（= more emphasis on efficiency，对效率的强调，介词短语 on efficiency）
 
 than 把这两个介词短语连起来比较：对压力的强调，少于对效率的强调。
 
@@ -68,7 +68,7 @@ than 把这两个介词短语连起来比较：对压力的强调，少于对效
 原句：Some companies have introduced flexible working time with less emphasis on pressure ________.
 
 去掉修饰、留下主干：Some companies have introduced flexible working time.
-伴随部分补全：with less emphasis on pressure than more on efficiency（对压力的强调，少于对效率的强调）。
+伴随部分补全：with less emphasis <span style="background-color:#fff3b0">on pressure</span> than more <span style="background-color:#fff3b0">on efficiency</span>（对压力的强调，少于对效率的强调）。
 
 整句大意：一些公司推行了弹性工作制，对压力的强调少于对效率的强调。
 
