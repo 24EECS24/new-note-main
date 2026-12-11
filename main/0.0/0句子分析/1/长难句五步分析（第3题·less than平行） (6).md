@@ -36,7 +36,6 @@ D. than more on efficiency
 >[!note]- （L8）介词 with 表伴随
 > <p dir="auto">介词 with/without：伴随着有……/没有……。本句 with less emphasis on pressure... 作伴随状语，说明推行弹性工作制时伴随的态度：对压力强调得少。
 > 链接：<a class="internal-link" href="Lecture 8：介词短语" data-href="Lecture 8：介词短语" target="_blank" rel="noopener nofollow">Lecture 8：介词短语</a>
-
 ## 第三步：分析主谓
 
 原句：<span style="background-color:#e8f1ff">Some companies</span> <span style="background-color:#ffe9e9">have introduced</span> <span style="background-color:#f1eaff">flexible working time</span> with less emphasis on pressure ________ .
