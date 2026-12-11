@@ -29,7 +29,7 @@ D. than more on efficiency
 
 ## 第二步：标点、连接词拆分
 
-原句：Some companies have introduced flexible working time <span style="background-color:#fff1e0">with</span> less emphasis on pressure ________ .
+原句：Some companies have introduced flexible working time <span style="background-color:#fff1e0">with</span> less emphasis on pressure _______ .
 
 本句没有逗号，也没有从句连接词（没有 that/which/when/if 等）。<span style="background-color:#fff1e0">with</span> 是介词，引导伴随状语 with less emphasis on pressure，整句是一个主句，内部不再拆出从句。链接：[[Lecture 8：介词短语]]
 
