@@ -1,6 +1,6 @@
 # 长难句五步分析 · 第3题
 
-原题：Some companies have introduced flexible working time with less emphasis on pressure ________.
+原题：Some companies have introduced flexible working time with less emphasis on pressure ________ .
 A. and more on efficiency
 B. and more efficiency
 C. than efficiency
@@ -12,7 +12,7 @@ D. than more on efficiency
 
 ## 第一步：找谓语动词
 
-原句：Some companies <span style="background-color:#ffe9e9">have introduced</span> flexible <span style="background-color:#e8fbe8">working</span> time with less emphasis on pressure ________.
+原句：Some companies <span style="background-color:#ffe9e9">have introduced</span> flexible <span style="background-color:#e8fbe8">working</span> time with less emphasis on pressure ________ . 
 
 句中动词形态盘点：
 
@@ -29,7 +29,7 @@ D. than more on efficiency
 
 ## 第二步：标点、连接词拆分
 
-原句：Some companies have introduced flexible working time <span style="background-color:#fff1e0">with</span> less emphasis on pressure ________.
+原句：Some companies have introduced flexible working time <span style="background-color:#fff1e0">with</span> less emphasis on pressure ________ .
 
 本句没有逗号，也没有从句连接词（没有 that/which/when/if 等）。<span style="background-color:#fff1e0">with</span> 是介词，引导伴随状语 with less emphasis on pressure，整句是一个主句，内部不再拆出从句。链接：[[Lecture 8：介词短语]]
 
@@ -39,7 +39,7 @@ D. than more on efficiency
 
 ## 第三步：分析主谓
 
-原句：<span style="background-color:#e8f1ff">Some companies</span> <span style="background-color:#ffe9e9">have introduced</span> <span style="background-color:#f1eaff">flexible working time</span> with less emphasis on pressure ________.
+原句：<span style="background-color:#e8f1ff">Some companies</span> <span style="background-color:#ffe9e9">have introduced</span> <span style="background-color:#f1eaff">flexible working time</span> with less emphasis on pressure ________ .
 
 - 主语：<span style="background-color:#e8f1ff">Some companies</span>（一些公司）
 - 谓语：<span style="background-color:#ffe9e9">have introduced</span>（已经推行了）
