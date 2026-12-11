@@ -1,6 +1,6 @@
 # 长难句五步分析 · 第3题
 
-原题：Some companies have introduced flexible working time with less emphasis on pressure ___ .
+原题：Some companies have introduced flexible working time with less emphasis on pressure ________.
 A. and more on efficiency
 B. and more efficiency
 C. than efficiency
@@ -12,12 +12,12 @@ D. than more on efficiency
 
 ## 第一步：找谓语动词
 
-原句：Some companies <span style="background-color:#ffcccc">have introduced</span> flexible <span style="background-color:#ccffcc">working</span> time with less emphasis on pressure ________.
+原句：Some companies <span style="background-color:#ffe9e9">have introduced</span> flexible <span style="background-color:#e8fbe8">working</span> time with less emphasis on pressure ________.
 
 句中动词形态盘点：
 
-- <span style="background-color:#ffcccc">have introduced</span>：谓语①，一个整体（多词谓语），现在完成时（have + done），主动语态，是全句唯一的谓语动词。链接：[[Lecture 2：时态]]
-- <span style="background-color:#ccffcc">working</span>：动名词，非谓语，修饰名词 time，作前置定语。链接：[[Lecture 10：非谓语动词]]
+- <span style="background-color:#ffe9e9">have introduced</span>：谓语①，一个整体（多词谓语），现在完成时（have + done），主动语态，是全句唯一的谓语动词。链接：[[Lecture 2：时态]]
+- <span style="background-color:#e8fbe8">working</span>：动名词，非谓语，修饰名词 time，作前置定语。链接：[[Lecture 10：非谓语动词]]
 
 >[!note]- （L2）现在完成时
 > 现在完成时含义：现在的之前，站在现在往之前看，事情完成了，在现在和过去之间架起桥梁，横跨两个时间点。谓语动词 = have/has + done。本句 have introduced 即 have + introduced（过去分词）。
@@ -29,9 +29,9 @@ D. than more on efficiency
 
 ## 第二步：标点、连接词拆分
 
-原句：Some companies have introduced flexible working time <span style="background-color:#ffe0b3">with</span> less emphasis on pressure ________.
+原句：Some companies have introduced flexible working time <span style="background-color:#fff1e0">with</span> less emphasis on pressure ________.
 
-本句没有逗号，也没有从句连接词（没有 that/which/when/if 等）。<span style="background-color:#ffe0b3">with</span> 是介词，引导伴随状语 with less emphasis on pressure，整句是一个主句，内部不再拆出从句。链接：[[Lecture 8：介词短语]]
+本句没有逗号，也没有从句连接词（没有 that/which/when/if 等）。<span style="background-color:#fff1e0">with</span> 是介词，引导伴随状语 with less emphasis on pressure，整句是一个主句，内部不再拆出从句。链接：[[Lecture 8：介词短语]]
 
 >[!note]- （L8）介词 with 表伴随
 > 介词 with/without：伴随着有……/没有……。本句 with less emphasis on pressure... 作伴随状语，说明推行弹性工作制时伴随的态度：对压力强调得少。
@@ -39,23 +39,23 @@ D. than more on efficiency
 
 ## 第三步：分析主谓
 
-原句：<span style="background-color:#cde4ff">Some companies</span> <span style="background-color:#ffcccc">have introduced</span> <span style="background-color:#e8d9ff">flexible working time</span> with less emphasis on pressure ________.
+原句：<span style="background-color:#e8f1ff">Some companies</span> <span style="background-color:#ffe9e9">have introduced</span> <span style="background-color:#f1eaff">flexible working time</span> with less emphasis on pressure ________.
 
-- 主语：<span style="background-color:#cde4ff">Some companies</span>（一些公司）
-- 谓语：<span style="background-color:#ffcccc">have introduced</span>（已经推行了）
-- 宾语：<span style="background-color:#e8d9ff">flexible working time</span>（弹性工作时间）
-- 伴随状语：with less emphasis on pressure ______（伴随着对压力强调得少……）
+- 主语：<span style="background-color:#e8f1ff">Some companies</span>（一些公司）
+- 谓语：<span style="background-color:#ffe9e9">have introduced</span>（已经推行了）
+- 宾语：<span style="background-color:#f1eaff">flexible working time</span>（弹性工作时间）
+- 伴随状语：with less emphasis on pressure ________（伴随着对压力强调得少……）
 
 主谓宾主干：Some companies have introduced flexible working time.
 
 ## 第四步：分裂、嵌套、平行
 
-补全句：Some companies have introduced flexible working time with less emphasis <span style="background-color:#fff3b0">on pressure</span> than more <span style="background-color:#fff3b0">on efficiency</span>.
+补全句：Some companies have introduced flexible working time with less emphasis <span style="background-color:#fff9e6">on pressure</span> than more <span style="background-color:#fff9e6">on efficiency</span>.
 
 本题考点在平行结构：less 是比较级，比较两端要词性相同、形式一致。
 
-- 一端：emphasis <span style="background-color:#fff3b0">on pressure</span>（对压力的强调，介词短语 on pressure）
-- 另一端：more <span style="background-color:#fff3b0">on efficiency</span>（= more emphasis on efficiency，对效率的强调，介词短语 on efficiency）
+- 一端：emphasis <span style="background-color:#fff9e6">on pressure</span>（对压力的强调，介词短语 on pressure）
+- 另一端：more <span style="background-color:#fff9e6">on efficiency</span>（= more emphasis on efficiency，对效率的强调，介词短语 on efficiency）
 
 than 把这两个介词短语连起来比较：对压力的强调，少于对效率的强调。链接：[[Lecture 24：平行结构]]
 
@@ -68,7 +68,7 @@ than 把这两个介词短语连起来比较：对压力的强调，少于对效
 原句：Some companies have introduced flexible working time with less emphasis on pressure ________.
 
 去掉修饰、留下主干：Some companies have introduced flexible working time.
-伴随部分补全：with less emphasis <span style="background-color:#fff3b0">on pressure</span> than more <span style="background-color:#fff3b0">on efficiency</span>（对压力的强调，少于对效率的强调）。
+伴随部分补全：with less emphasis <span style="background-color:#fff9e6">on pressure</span> than more <span style="background-color:#fff9e6">on efficiency</span>（对压力的强调，少于对效率的强调）。
 
 整句大意：一些公司推行了弹性工作制，对压力的强调少于对效率的强调。
 
