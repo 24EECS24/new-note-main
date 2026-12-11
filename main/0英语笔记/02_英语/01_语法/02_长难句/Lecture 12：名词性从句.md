@@ -101,7 +101,7 @@ date: 2024-03-13
 	+ filter out what：动宾宾语从句；
 	+ from what：介宾宾语从句；
 * 补充：宾语从句后置，it 作形式宾语；
-	* *That kind of activity makes <u>it</u> less likely <u>that the court's decisions will be accepted as impartial judaments</u>*
+	* *That kind of activity makes <u>it</u> less likely <u>that the court's decisions will be accepted as impartial judgments</u>*
 	* it 是形式宾语，真正的宾语为 the court's decisions will be accepted as impartia；
 	* 宾语从句为什么往后放：
 		* 1. 在主谓宾补中，除了宾语外，还有其他补充的部分（补语），所以会干扰到彼 Task 的执行；
