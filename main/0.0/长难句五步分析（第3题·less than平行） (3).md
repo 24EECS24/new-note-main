@@ -63,7 +63,7 @@ than 把这两个介词短语连起来比较：对压力的强调，少于对效
 > 平行结构：几个成分并列在一起、重要性相同，并列的多个成分之间必须词性相同、形式一致。本句 than 前后两端都是介词短语（on pressure ∥ on efficiency），形式一致，构成比较平行。
 > 链接：[[Lecture 24：平行结构]]
 
-第五步：简化找核心
+## 第五步：简化找核心
 
 原句：Some companies have introduced flexible working time with less emphasis on pressure ________.
 
@@ -72,7 +72,7 @@ than 把这两个介词短语连起来比较：对压力的强调，少于对效
 
 整句大意：一些公司推行了弹性工作制，对压力的强调少于对效率的强调。
 
-**选项排除** 
+选项排除
 
 - A. and more on efficiency：and 是并列连词，不能和比较级 less 搭配；比较级要配 than，排除。
 - B. and more efficiency：and 不能配 less，且 more efficiency 是名词短语，与 on pressure（介词短语）形式不一致，排除。
