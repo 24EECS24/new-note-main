@@ -12,7 +12,7 @@ D. than more on efficiency
 
 ## 第一步：找谓语动词
 
-原句：Some companies <span style="color:red">have introduced</span> flexible working time with less emphasis on pressure ________.
+原句：Some companies <span style="color:red">have introduced</span> flexible <span style="color:green">working</span> time with less emphasis on pressure ________.
 
 句中动词形态盘点：
 
