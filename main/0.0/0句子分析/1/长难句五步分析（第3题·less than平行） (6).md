@@ -34,8 +34,8 @@ D. than more on efficiency
 本句没有逗号，也没有从句连接词（没有 that/which/when/if 等）。<span style="background-color:#fff1e0">with</span> 是介词，引导伴随状语 with less emphasis on pressure，整句是一个主句，内部不再拆出从句。链接：[[Lecture 8：介词短语]]
 
 >[!note]- （L8）介词 with 表伴随
-> 介词 with/without：伴随着有……/没有……。本句 with less emphasis on pressure... 作伴随状语，说明推行弹性工作制时伴随的态度：对压力强调得少。
-> 链接：[[Lecture 8：介词短语]]
+> <p dir="auto">介词 with/without：伴随着有……/没有……。本句 with less emphasis on pressure... 作伴随状语，说明推行弹性工作制时伴随的态度：对压力强调得少。
+> 链接：<a class="internal-link" href="Lecture 8：介词短语" data-href="Lecture 8：介词短语" target="_blank" rel="noopener nofollow">Lecture 8：介词短语</a>
 
 ## 第三步：分析主谓
 
