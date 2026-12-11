@@ -39,7 +39,7 @@ date: 2024-03-13
 
 ## 12.3 宾语从句的用法
 ### 12.3.1 宾语从句基础
-**什么是宾语从句**
+**什么是宾语从句** 
 + 核心概念：一个句子作宾语，放在另一个句子（主句）中；
 + 图示：
 	+ 法官肯尼迪写道，之前的决议是有瑕疵的；
@@ -80,9 +80,9 @@ date: 2024-03-13
 		+ 4. 什么都不缺：that
 + 举例：
 	+ 我知道你昨天去商店买了东西什么；
-		+ *I know <u>what</u> you bought at the store yesterday.*
+		+ *I know <u>what</u> you bought at the store yesterday.* 
 
-**总结：宾语从句的位置**
+**总结：宾语从句的位置** 
 + 核心概念：三种位置，每种位置时的含义不一样；
 + 1. 动宾：
 	+ 动单宾：及物动词 + 从句； 
@@ -90,8 +90,8 @@ date: 2024-03-13
 + 2. 介宾
 + 3. 形容词 + 宾语从句（了解即可）；
 
-**动宾：动单宾**
-+ *... Scientists believe <u>that intelligence can expand and fluctuate according to mental effort</u>.*
+**动宾：动单宾** 
++ *... Scientists believe <u>that intelligence can expand and fluctuate according to mental effort</u>.* 
 	+ belive ... 相信什么：因为是跟在动词 belive 后背，所以是动单宾；
 + *... Users could tell advertisers that <u>they did not want to be followed</u>*
 + 补充：非谓语动词 + 宾语
