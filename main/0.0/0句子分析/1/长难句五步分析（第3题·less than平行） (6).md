@@ -7,8 +7,6 @@ B. and more efficiency
 C. than efficiency
 D. than more on efficiency
 
-
-
 ?
 
 ````````col
