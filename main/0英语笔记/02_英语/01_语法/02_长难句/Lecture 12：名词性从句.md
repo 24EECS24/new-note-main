@@ -60,7 +60,7 @@ date: 2024-03-13
 	+ 将疑问句中开头的谓语动词往后放，或者和文中的谓语动词合并，然后加在主句后背；
 	+ *We suddenly can't remember <u>where we put the keus just a moment ago</u>.*
 + 3. 一般疑问句改为从句
-	+ 把一般疑问句加入到主句后，前面加是否（if、**weather**），推荐加 weather； 
+	+ 把一般疑问句加入到主句后，前面加是否（if、**whether**），推荐加 weather； 
 	+ 一般疑问：Are other clients going to abandon me, too?
 		+ 回答一般只有是、或者不是；
 	+ 改完后：*I don't know <u>if other clients are going to abandon me, too</u>….*
