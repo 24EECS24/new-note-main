@@ -92,7 +92,7 @@ date: 2024-03-13
 
 **动宾：动单宾** 
 + *... Scientists believe <u>that intelligence can expand and fluctuate according to mental effort</u>.* 
-	+ belive ... 相信什么：因为是跟在动词 belive 后背，所以是动单宾；
+	+ believe ... 相信什么：因为是跟在动词 believe 后背，所以是动单宾；
 + *... Users could tell advertisers that <u>they did not want to be followed</u>*
 + 补充：非谓语动词 + 宾语
 	+ *.. She wanted to know <u>if vaccines come from animal research</u>.* 
