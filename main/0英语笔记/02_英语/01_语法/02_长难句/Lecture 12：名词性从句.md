@@ -16,7 +16,7 @@ date: 2024-03-13
 + 重点学习从句：因为主句通常没什么变化，变化主要集中在从句当中。
 
 ### 12.1.1 主从复合句的构成
-**构成分析**
+**构成分析** 
 + 主句：*America's new plan to buy up toxic assets will not work.*
 + 从句 1：*<u>unless</u> banks mark assets to levels*
 + 从句 2：*<u>which</u> buyers find attractive.*
