@@ -140,7 +140,7 @@ date: 2024-03-13
 + *yet the fact ==remains== <u>that</u> the merger movement must be watched*
 	+ remains：系动词；
 + *Human nature ==being== <u>what it is</u>, most people stick with default settings.*
-+ *The explanation for insensitivity to smell seems ==to be== <u>that</u> <span style="background:#d3f8b6">the brain finds it inefficient to keep all smell receptors working allthe time but can create new receptors if necessary</span>.*
++ *The explanation for insensitivity to smell seems ==to be== <u>that</u> <span style="background:#d3f8b6">the brain finds it inefficient to keep all smell receptors working all the time but can create new receptors if necessary</span>.*
 	+ be 动词后，接的是一个很长的表语从句；
 
 ## 12.5 主语从句
