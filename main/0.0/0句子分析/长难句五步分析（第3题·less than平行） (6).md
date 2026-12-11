@@ -65,7 +65,7 @@ than 把这两个介词短语连起来比较：对压力的强调，少于对效
 
 ## 第五步：简化找核心
 
-原句：Some companies have introduced flexible working time with less emphasis on pressure ________.
+原句：Some companies have introduced flexible working time with less emphasis on pressure ________ .
 
 去掉修饰、留下主干：Some companies have introduced flexible working time.
 伴随部分补全：with less emphasis <span style="background-color:#fff9e6">on pressure</span> than more <span style="background-color:#fff9e6">on efficiency</span>（对压力的强调，少于对效率的强调）。
