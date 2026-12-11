@@ -53,7 +53,7 @@ date: 2024-03-13
 	+ 3. 即：**宾语从句总是陈述句**；
 + 1. 陈述句改为从句
 	+ 将陈述句前面加 that，直接放到主句后背；
-	+ *Dr. Worm acknowledges （that）<u>these fiqures are conservative</u>.*
+	+ *Dr. Worm acknowledges （that）<u>these figures are conservative</u>.* 
 		+ that：虽然可以省略，但是不推荐省略掉；
 	+ *We believe （that）<u>consumers should have more control</u>.*
 + 2. 疑问句改为从句
