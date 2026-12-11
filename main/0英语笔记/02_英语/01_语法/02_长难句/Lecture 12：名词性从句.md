@@ -97,7 +97,7 @@ date: 2024-03-13
 + 补充：非谓语动词 + 宾语
 	+ *.. She wanted to know <u>if vaccines come from animal research</u>.* 
 + 补充：多个宾语从句
-	+ *To filter out <u>what</u> is unique from <u>what</u> is shared might enable us to understand <u>how</u> ==complex cultural behavior arose== **and** <u>what</u> ==guides it inevolutionary or co gnitive terms==.*
+	+ *To filter out <u>what</u> is unique from <u>what</u> is shared might enable us to understand <u>how</u> ==complex cultural behavior arose== **and** <u>what</u> ==guides it inevolutionary or cognitive terms==.* 
 	+ filter out what：动宾宾语从句；
 	+ from what：介宾宾语从句；
 * 补充：宾语从句后置，it 作形式宾语；
