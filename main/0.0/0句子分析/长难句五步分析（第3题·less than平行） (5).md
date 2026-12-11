@@ -1,6 +1,6 @@
 # 长难句五步分析 · 第3题
 
-原题：Some companies have introduced flexible working time with less emphasis on pressure ________.
+原题：Some companies have introduced flexible working time with less emphasis on pressure ___ .
 A. and more on efficiency
 B. and more efficiency
 C. than efficiency
@@ -44,7 +44,7 @@ D. than more on efficiency
 - 主语：<span style="background-color:#cde4ff">Some companies</span>（一些公司）
 - 谓语：<span style="background-color:#ffcccc">have introduced</span>（已经推行了）
 - 宾语：<span style="background-color:#e8d9ff">flexible working time</span>（弹性工作时间）
-- 伴随状语：with less emphasis on pressure ________（伴随着对压力强调得少……）
+- 伴随状语：with less emphasis on pressure ______（伴随着对压力强调得少……）
 
 主谓宾主干：Some companies have introduced flexible working time.
 
