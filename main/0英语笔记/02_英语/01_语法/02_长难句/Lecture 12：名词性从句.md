@@ -121,10 +121,10 @@ date: 2024-03-13
 + 注意：宾语从句中的 that 可以省略，但表语从句中的 that 不能省略；
 
 **举例**
-+ *Part of the issue is <u>that</u> airports have only so much room forscreening lanes.*
++ *Part of the issue is <u>that</u> airports have only so much room for screening lanes.* 
 	+ 一部分的问题是，机场只有有限的空间；
 + *This is <u>where</u> developing new habits comes in.*
-+ *This is <u>why</u> repeated attempts at reform legislation have failedin recent years.*
++ *This is <u>why</u> repeated attempts at reform legislation have failed in recent years.*
 
 ### 12.4.3 表语从句的位置
 **构成**
