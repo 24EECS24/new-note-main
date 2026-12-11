@@ -16,33 +16,6 @@ D. than more on efficiency
 flexGrow=20
 ===
 
-**答案**
-
-```````
-
-```````col-md
-flexGrow=1
-===
-
-
-
-
-
-```````
-````````
-
-
-zzzz
-
-
-
-**原题** 
-Some companies have introduced flexible working time with less emphasis on pressure ________ .
-A. and more on efficiency
-B. and more efficiency
-C. than efficiency
-D. than more on efficiency
-
 **答案**  ：D
 
 判定核心：less 是比较级，必须配 than；than 连接的比较两端要词性相同、形式一致。一端是 emphasis on pressure（介词短语），另一端也要是介词短语，即 more on efficiency（省略了 emphasis）。
@@ -117,4 +90,22 @@ than 把这两个介词短语连起来比较：对压力的强调，少于对效
 - B. and more efficiency：and 不能配 less，且 more efficiency 是名词短语，与 on pressure（介词短语）形式不一致，排除。
 - C. than efficiency：than 后只有名词 efficiency，与前面的 on pressure（介词短语）形式不一致，排除。
 - D. than more on efficiency：than 后 more on efficiency（= more emphasis on efficiency）与 on pressure 都是介词短语，形式一致，平行成立，正确。
+
+
+
+```````
+
+```````col-md
+flexGrow=1
+===
+
+
+
+
+
+```````
+````````
+
+
+zzzz
 
