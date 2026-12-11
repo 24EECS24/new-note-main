@@ -43,7 +43,7 @@ D. than more on efficiency
 - 主语：<span style="background-color:#e8f1ff">Some companies</span>（一些公司）
 - 谓语：<span style="background-color:#ffe9e9">have introduced</span>（已经推行了）
 - 宾语：<span style="background-color:#f1eaff">flexible working time</span>（弹性工作时间）
-- 伴随状语：with less emphasis on pressure ________（伴随着对压力强调得少……）
+- 伴随状语：with less emphasis on pressure ________ （伴随着对压力强调得少……）
 
 主谓宾主干：Some companies have introduced flexible working time.
 
