@@ -26,3 +26,4 @@ Review history written by Flashcard Studio. One JSON object per line. Do not edi
 {"t":1797331203052,"c":"5ae0w6","r":2,"k":1,"ivl":59,"li":26,"s":61.97,"d":6.01,"ms":48742,"dk":"flashcards/函数/三要素","f":"0/函数/函数三要素(select).md"}
 {"t":1797332181021,"c":"8l0bq8","r":2,"k":2,"ivl":0.0104,"li":0,"s":7.17,"d":8.01,"ms":60000,"dk":"flashcards/微分/不定积分","f":"0/微分/不定积分(select).md"}
 {"t":1797406438062,"c":"42aibn","r":2,"k":1,"ivl":46,"li":6,"s":44.95,"d":4.01,"ms":60000,"dk":"flashcards/微分/不定积分","f":"0/微分/不定积分(select).md"}
+{"t":1797420591688,"c":"aoxeqa","r":1,"k":1,"ivl":0.0069,"li":9,"s":1.61,"d":7.03,"ms":60000,"dk":"flashcards/微分/不定积分","f":"0/微分/不定积分(select).md"}
