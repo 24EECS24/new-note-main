@@ -5,5 +5,8 @@
   "monospaceFontFamily": "Cascadia Code",
   "theme": "moonstone",
   "interfaceFontFamily": "Comic Sans MS",
-  "showRibbon": true
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "callout-transparent"
+  ]
 }

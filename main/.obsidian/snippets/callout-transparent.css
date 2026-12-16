@@ -1,0 +1,9 @@
+/* 去掉 callout 标注块的整块底色，保留标题彩色与无边条外观 */
+.callout {
+	background-color: transparent !important;
+}
+
+.callout-content {
+	background-color: transparent !important;
+}
+/* （注：内容由AI生成） */
