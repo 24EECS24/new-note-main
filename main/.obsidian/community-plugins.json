@@ -1,6 +1,5 @@
 [
   "i18n",
-  "obsidian-callout-editor",
   "multi-column-markdown",
   "obsidian-columns",
   "obsidian-minimal-settings",
@@ -15,5 +14,6 @@
   "obsidian-git",
   "embed-html",
   "flashcard-studio",
-  "gogoga-mindmap"
+  "gogoga-mindmap",
+  "obsidian-callout-editor"
 ]
