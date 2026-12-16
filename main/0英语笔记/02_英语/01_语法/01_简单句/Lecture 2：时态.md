@@ -149,6 +149,119 @@
 **总结**
 ![[Pasted image 20240301132018.png]]
 ![[Pasted image 20240301132652.png]]
+
+
+
+<table style="width:100%;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.55;font-family:-apple-system,'Segoe UI','Microsoft YaHei',sans-serif">
+  <colgroup>
+    <col style="width:12%">
+    <col style="width:22%">
+    <col style="width:22%">
+    <col style="width:22%">
+    <col style="width:22%">
+  </colgroup>
+  <thead>
+    <tr>
+      <th style="background:#eef1f4;border:1px solid #d9dee4;padding:11px 10px;color:#333;font-weight:600;text-align:center">状态 ＼ 时间</th>
+      <th style="background:#eef1f4;border:1px solid #d9dee4;padding:11px 10px;color:#333;font-weight:600;text-align:center">过去</th>
+      <th style="background:#eef1f4;border:1px solid #d9dee4;padding:11px 10px;color:#333;font-weight:600;text-align:center">现在</th>
+      <th style="background:#eef1f4;border:1px solid #d9dee4;padding:11px 10px;color:#333;font-weight:600;text-align:center">将来</th>
+      <th style="background:#eef1f4;border:1px solid #d9dee4;padding:11px 10px;color:#333;font-weight:600;text-align:center">过去将来</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="background:#f7f8fa;border:1px solid #e2e6ea;padding:12px 11px;vertical-align:middle;color:#222;font-weight:600">一般</td>
+      <td style="background:#d3f8b6;border:1px solid #c2e6a0;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#4c5a43;margin-bottom:5px">一般过去时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>did</u></span>
+      </td>
+      <td style="background:#d3f8b6;border:1px solid #c2e6a0;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#4c5a43;margin-bottom:5px">一般现在时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>do / does</u></span>
+      </td>
+      <td style="background:#d3f8b6;border:1px solid #c2e6a0;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#4c5a43;margin-bottom:5px">一般将来时</span>
+        <span style="display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>will</u> + do</span>
+        <span style="display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328;margin-top:3px"><u>am/is/are</u> going to + do</span>
+      </td>
+      <td style="background:#d3f8b6;border:1px solid #c2e6a0;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#4c5a43;margin-bottom:5px">一般过去将来时</span>
+        <span style="display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>would</u> + do</span>
+        <span style="display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328;margin-top:3px"><u>was/were</u> going to + do</span>
+      </td>
+    </tr>
+    <tr>
+      <td style="background:#f7f8fa;border:1px solid #e2e6ea;padding:12px 11px;vertical-align:middle">
+        <span style="display:block;color:#222;font-weight:600">进行</span>
+        <span style="display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#8a929c;margin-top:4px">be + doing</span>
+      </td>
+      <td style="background:#d3f8b6;border:1px solid #c2e6a0;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#4c5a43;margin-bottom:5px">过去进行时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>was/were</u> + doing</span>
+      </td>
+      <td style="background:#d3f8b6;border:1px solid #c2e6a0;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#4c5a43;margin-bottom:5px">现在进行时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>am/is/are</u> + doing</span>
+      </td>
+      <td style="background:#ffffff;border:1px solid #e2e6ea;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#8a929c;margin-bottom:5px">将来进行时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>will be</u> + doing</span>
+      </td>
+      <td style="background:#ffffff;border:1px solid #e2e6ea;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#8a929c;margin-bottom:5px">过去将来进行时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>would be</u> + doing</span>
+      </td>
+    </tr>
+    <tr>
+      <td style="background:#f7f8fa;border:1px solid #e2e6ea;padding:12px 11px;vertical-align:middle">
+        <span style="display:block;color:#222;font-weight:600">完成</span>
+        <span style="display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#8a929c;margin-top:4px">have + done</span>
+      </td>
+      <td style="background:#d3f8b6;border:1px solid #c2e6a0;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#4c5a43;margin-bottom:5px">过去完成时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>had</u> + done</span>
+      </td>
+      <td style="background:#d3f8b6;border:1px solid #c2e6a0;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#4c5a43;margin-bottom:5px">现在完成时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>have/has</u> + done</span>
+      </td>
+      <td style="background:#ffffff;border:1px solid #e2e6ea;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#8a929c;margin-bottom:5px">将来完成时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>will have</u> + done</span>
+      </td>
+      <td style="background:#ffffff;border:1px solid #e2e6ea;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#8a929c;margin-bottom:5px">过去将来完成时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>would have</u> + done</span>
+        <span style="display:inline-block;margin-top:7px;font-size:11.5px;line-height:1.4;color:#b3541e;background:#fdecdc;border:1px solid #f4cfae;border-radius:999px;padding:1px 9px">虚拟语气高频 · L15</span>
+      </td>
+    </tr>
+    <tr>
+      <td style="background:#f7f8fa;border:1px solid #e2e6ea;padding:12px 11px;vertical-align:middle">
+        <span style="display:block;color:#222;font-weight:600">完成进行</span>
+        <span style="display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:#8a929c;margin-top:4px">have been doing</span>
+      </td>
+      <td style="background:#ffffff;border:1px solid #e2e6ea;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#8a929c;margin-bottom:5px">过去完成进行时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>had been</u> + doing</span>
+      </td>
+      <td style="background:#ffffff;border:1px solid #e2e6ea;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#8a929c;margin-bottom:5px">现在完成进行时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>have/has been</u> + doing</span>
+      </td>
+      <td style="background:#ffffff;border:1px solid #e2e6ea;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#8a929c;margin-bottom:5px">将来完成进行时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>will have been</u> + doing</span>
+      </td>
+      <td style="background:#ffffff;border:1px solid #e2e6ea;padding:12px 13px;vertical-align:top">
+        <span style="display:block;font-size:12.5px;color:#8a929c;margin-bottom:5px">过去将来完成进行时</span>
+        <span style="font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#1f2328"><u>would have been</u> + doing</span>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
 #### 2.2.3.4 完成进行时时态
 **完成进行时**
 + 含义：在完成的基础上，强调持续进行、正在进行；
