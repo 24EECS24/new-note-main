@@ -12,5 +12,6 @@
   "Editor@@h3-accent-color@@dark": "#9ED4F6",
   "Editor@@h3-color-select": "h3-color-designated",
   "Editor@@text-highlight-bg@@light": "#C9E6C9",
-  "Editor@@text-highlight-bg@@dark": "#371936"
+  "Editor@@text-highlight-bg@@dark": "#371936",
+  "Editor@@callout-style-select": "callout-style-1"
 }
