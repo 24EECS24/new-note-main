@@ -27,6 +27,13 @@ air-conditioner（）
 
 判定核心：have 在此是使役动词，宾语 the serviceman 是人，后面的动作 install 由这个人主动发出，用 have + 宾语 + 动词原形（省略 to 的不定式）作宾补，即 have sb do sth，故选 install。若宾语是被做的事物，才用 have + 宾语 + done。
 
+
+**单词** 
+
+install（安装）
+
+air-conditioner（空调）
+
 **理解** 
 
 - 谓语是：( be going to do)
