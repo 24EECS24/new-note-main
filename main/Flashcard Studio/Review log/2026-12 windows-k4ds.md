@@ -39,3 +39,4 @@ Review history written by Flashcard Studio. One JSON object per line. Do not edi
 {"t":1797495149213,"c":"7dgwcj","r":3,"k":2,"ivl":12,"li":0,"s":11.57,"d":7.02,"ms":60000,"dk":"flashcards/微分/不定积分","f":"0/微分/不定积分(select).md"}
 {"t":1797498096034,"c":"7hxoao","r":1,"k":2,"ivl":0.0069,"li":0,"s":0.43,"d":9.01,"ms":60000,"dk":"flashcards/微分/不定积分","f":"0/微分/不定积分(select).md"}
 {"t":1797498259945,"c":"g9msj1","r":3,"k":2,"ivl":9,"li":0,"s":11.36,"d":7.02,"ms":60000,"dk":"flashcards/微分/不定积分","f":"0/微分/不定积分(select).md"}
+{"t":1797501886001,"c":"kpflvj","r":3,"k":0,"n":1,"ivl":0.0069,"li":0,"s":2.31,"d":2.12,"ms":33596,"dk":"flashcards/语法/长难句/名词性从句","f":"0.0/0英语题/2长难句/12名词性从句.md"}
