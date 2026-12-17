@@ -15,7 +15,6 @@ install（）
 air-conditioner（）
 
 
-
 **理解** 
 
 - 谓语是：()
