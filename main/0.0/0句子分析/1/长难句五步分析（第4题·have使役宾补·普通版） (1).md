@@ -32,12 +32,24 @@ They are going to have the serviceman ________ an air-conditioner in the office 
 > 链接：[[Lecture 1：简单句的核心构成]]
 
 >[!note]- （L10）宾补 install 是非谓语
-> 句子当中已经有谓语时，此时新加入的动词都是非谓语动词；to do 无论是否单独出现，一定是非谓语。本句已有谓语 are going to have，install 不再承担谓语，是作宾补的不定式（使役动词后省略 to）。
+> 句子当中已经有谓语时，此时新加入的动词都是非谓语动词；to do 无论是否单独出现，一定是非谓语。本句已有谓语 are going to have，install 不再承担谓语，是作宾补的不定式（使役动词后省略 to，动词原形仍是不定式）。
 > 链接：[[Lecture 10：非谓语动词]]
 
->[!note]- （L4）被动对照：have sth done
-> 被动语态构成 be + done；done 表示被动的动作，用 be 体现被动的时间。have sth done 结构中宾补用过去分词，宾语是被做的事物。本句宾语 the serviceman 是人，不是被安装的对象，故不用过去分词宾补。
+>[!note]- （克隆库·anti-71 / yulaoshi）使役动词后宾补省略 to
+> 来源：anti-71《非谓语的五大难点》《实战篇第五十九句》；yulaoshizuikeai《01 不定式（to do）句法功能与考点》。
+> 使役动词 let/make/have/help（“要”“使”“让”）后接动词不定式作宾语补足语时，省略不定式符号 to，用动词原形；例句 I will have him come and help you.；let sb. (to) do，have、make 同。在使役动词（make, let, have）和感官动词（see, watch, hear, notice, feel）后作宾补时，不定式须省略 to。注意变被动语态时必须还原 to：He was seen to enter the building. / The naughty boy was made to stand there.
+> 来源：anti-71 语法《非谓语的五大难点》《实战篇第五十九句》；yulaoshizuikeai《不定式 to do 句法功能与考点》。
+
+>[!note]- （克隆库·anti-71 / yulaoshi / githoldder）SVOC 宾补判断
+> 来源：anti-71《宾补动词》；yulaoshizuikeai《简单句7大基本句型》；githoldder《201-五大基本句型》。
+> 有些及物动词后加宾语语义还不完整，还需添加补语，这类动词称宾补动词，对应 S + V + O + OC。宾语与宾语补足语之间存在逻辑上的主谓或主表关系；判断方法：在宾语和宾补之间加一个“是”，能捋顺成完整句子就是宾补（We painted the wall white → The wall is white）。双宾语的间接宾语与直接宾语之间没有这种主谓/主表关系。本句 the serviceman 与 install 之间：The serviceman installs the air-conditioner，主谓成立，故 install 是宾补。
+> 来源：anti-71《宾补动词》；yulaoshizuikeai《简单句7大基本句型》；githoldder《201-五大基本句型》。
+
+>[!note]- （克隆库·yulaoshi / L4）分词宾补与 have sth done 对照
+> 来源：yulaoshizuikeai《04 分词作补足语与 with 复合结构》；Lecture 4《被动语态》。
+> 感官/使役动词后也可接分词宾补：see sb doing（主动、进行），see sth done（被动、完成），keep sb waiting（让某人一直等待），leave the door locked（让门锁着）。被动语态构成 be + done，done 表示被动的动作；have sth done 结构中宾补用过去分词，宾语是被做的事物。本句宾语 the serviceman 是人，不是被安装的对象，故不用过去分词宾补。
 > 链接：[[Lecture 4：被动语态]]
+> 来源：yulaoshizuikeai《分词作补足语与 with 复合结构》。
 
 >[!note]- （L8）介词短语是扩展成分
 > 介词短语 = 介词 + 名词/代词/动名词（doing）；它是句子的扩展成分，属于非核心成分，简化找核心时可先去掉。本句 in the office 是地点介词短语。
@@ -46,14 +58,6 @@ They are going to have the serviceman ________ an air-conditioner in the office 
 >[!note]- （L20）先找谓语再找主语
 > 先找谓语动词，谓语动词前面的就是主语；断开长难句只看谓语动词，不考虑非谓语。本句谓语 are going to have 前面的 They 是主语，install 是非谓语，不计作谓语。
 > 链接：[[Lecture 20：断开长难句之分析主谓]]
-
->[!note]- （笔记外参考·githoldder 201）SVOC 主谓宾补
-> 宾补说明宾语的身份、状态或动作；宾补形式有名词、形容词、不定式、分词、介词短语。判断技巧：宾语 + 补语之间存在主谓关系——在宾语和补语之间加一个 be 动词能构成完整句子，就是宾补。本句 the serviceman 与 install 之间：The serviceman installs the air-conditioner，主谓成立，故 install 是宾补。
-> 来源：githoldder 语法《201-五大基本句型》。
-
->[!note]- （笔记外补充）使役动词 have 后的宾补（省 to）
-> have 作使役动词时有三种宾补：have + 宾语（人）+ 动词原形（省略 to 的不定式），让某人做某事；have + 宾语 + doing，让……一直处于某种状态；have + 宾语（物）+ done，让某事被（别人）做。本句宾语 the serviceman 是人，install 由他主动发出，用动词原形 install。
-> 缺口说明：L1、L10、L4 与 githoldder 201 只给了宾补框架、非谓语判定和 have sth done 分词宾补，没有直接写“使役动词 have/make/let 后接不带 to 不定式”这一条；L10 的非谓语分类也只列 to do/doing/done，未覆盖省 to 原形。本规则依据外部权威语法：Cambridge Dictionary（have + object + infinitive without to；have + object + -ed form）与 2017 河南专升本英语真题详解（have sb do sth）。
 
 *第二步：标点、连接词拆分* 
 
@@ -79,7 +83,7 @@ They are going to have the serviceman ________ an air-conditioner in the office 
 本句是简单句，没有分裂、嵌套或平行结构；核心是 SVOC 使役宾补。have 作使役动词时宾补有三种，按宾语是人是物、动作主被动区分：
 
 - have + 宾语（人）+ 动词原形（do）：让某人做某事，动作由宾语主动发出，如本句 have the serviceman install。
-- have + 宾语 + doing：让……一直处于某种状态。
+- have + 宾语 + doing：让……一直处于某种状态，如 keep sb waiting。
 - have + 宾语（物）+ done：让某事被（别人）做，宾语是动作承受者，如 have the air-conditioner installed。
 
 本句宾语是人称 serviceman，install 由他主动发出，所以用动词原形 install；被安装的是 air-conditioner，不是 serviceman。链接：[[Lecture 4：被动语态]]
@@ -97,10 +101,10 @@ They are going to have the serviceman ________ an air-conditioner in the office 
 *选项排除/其他* 
 
 - A. install：have sb do sth，宾语是人 + 主动动词原形宾补，正确。
-- B. to install：have 作使役动词后不定式宾补要省略 to，不能带 to；对比 ask/want/expect sb to do 才带 to，排除。
+- B. to install：have 作使役动词后不定式宾补要省略 to，不能带 to；对比 ask/tell/want/expect sb to do 才带 to，排除。
 - C. to be installed：既被动又带 to，serviceman 不能“被安装”，形式和语义都不成立，排除。
 - D. installed：have sth done 的宾补用过去分词，要求宾语是被做的事物；本句宾语是人称 serviceman，“维修工被安装”语义不通，排除。
 
-补充：next week 表示将来的计划安排，主句用 be going to。知识缺口（如实说）：使役动词 have/make/let 后接不带 to 不定式这一条，Lecture 笔记与 githoldder 附录都没有直接写明，上面的省 to 规则来自 Cambridge Dictionary 与 2017 河南专升本英语真题详解，需要单独记；have sb do 与 have sth done 的区分也要对照宾语是人还是物、动作是主动还是被动来判断。
+补充：next week 表示将来的计划安排，主句用 be going to。规则来源说明：使役动词后宾补省 to 这一条，Lecture L10 只列了 to do/doing/done 三种形态、未写使役省 to，由克隆库 anti-71《非谓语的五大难点》《实战篇第五十九句》和 yulaoshizuikeai《不定式 to do 句法功能与考点》补齐；附带易混点：该结构变被动时 to 要还原（was made to stand / was seen to enter）。have sb do 与 have sth done 的区分，对照宾语是人还是物、动作是主动还是被动来判断。
 
 > （注：部分内容由豆包 AI 生成）
