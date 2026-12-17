@@ -10,8 +10,8 @@ They are going to have the serviceman ________ an air-conditioner in the office 
 
 **理解** 
 
-谓语是：()
-the serviceman是句子的什么成分？
+- 谓语是：()
+- the serviceman是句子的什么成分？
 仅仅是说哪三个使役动词（），后接不定式作宾补时规定（）？
 什么（）动词和这3个使役动词一样？
 
@@ -21,10 +21,10 @@ the serviceman是句子的什么成分？
 
 **理解** 
 
-谓语是：( be going to do)
-the serviceman是句子的宾语
-仅仅是说make / let / have 这三个使役动词，后接不定式作宾补时规定省略 to？
-什么（）动词和这3个使役动词一样？
+- 谓语是：( be going to do)
+- the serviceman是句子的宾语
+- 仅仅是说make / let / have 这三个使役动词，后接不定式作宾补时规定省略 to
+- 感官动词see, hear, watch, notice, observe, feel, listen to, look at动词和这3个使役动词一样，后接不定式作宾补时规定省略 to
 
 
 
