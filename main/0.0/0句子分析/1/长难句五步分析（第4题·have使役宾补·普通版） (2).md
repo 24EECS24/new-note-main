@@ -10,6 +10,10 @@ They are going to have the serviceman ________ an air-conditioner in the office 
 
 **单词** 
 
+install（）
+
+air-conditioner（）
+
 
 
 **理解** 
