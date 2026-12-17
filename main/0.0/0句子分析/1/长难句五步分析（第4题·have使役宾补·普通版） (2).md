@@ -9,8 +9,10 @@ They are going to have the serviceman ________ an air-conditioner in the office 
 
 
 **理解** 
+
 谓语是：()
 the serviceman是句子的什么成分？
+仅仅是说哪三个使役动词（），后接不定式作宾补时规定（）？
 
 
 **答案**  ：A
