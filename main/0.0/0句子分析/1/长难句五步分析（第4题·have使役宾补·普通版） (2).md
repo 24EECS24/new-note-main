@@ -31,7 +31,7 @@ air-conditioner（）
 
 - 谓语是：( be going to do)
 - the serviceman是句子的宾语
-- 仅仅是说make / let / have 这三个使役动词，后接不定式作宾补时规定省略 to
+- 仅仅是说make / let / have 这三个使役动词，后接非谓语不定式作宾补时规定省略 to
 - 感官动词see, hear, watch, notice, observe, feel, listen to, look at动词和这3个使役动词一样，后接不定式作宾补时规定省略 to
 
 
