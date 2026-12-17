@@ -28,7 +28,6 @@ They are going to have the serviceman ________ an air-conditioner in the office 
 - 感官动词see, hear, watch, notice, observe, feel, listen to, look at动词和这3个使役动词一样，后接不定式作宾补时规定省略 to
 
 
-
 **解析** 
 
 *第一步：找谓语动词* 
