@@ -22,8 +22,8 @@ the serviceman是句子的什么成分？
 **理解** 
 
 谓语是：( be going to do)
-the serviceman是句子的什么成分？
-仅仅是说哪三个使役动词（），后接不定式作宾补时规定（）？
+the serviceman是句子的宾语
+仅仅是说make / let / have 这三个使役动词，后接不定式作宾补时规定省略 to？
 什么（）动词和这3个使役动词一样？
 
 
