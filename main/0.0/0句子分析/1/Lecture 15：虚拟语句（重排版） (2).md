@@ -68,18 +68,18 @@ date: 2024-03-20
 
 **本章汇总**
 
-| 场景 | if 从句 | 主句 | 备注 |
-| ---- | ------- | ---- | ---- |
-| 与现在相反 | did / were | would/could/should/might + do | |
-| 与过去相反 | had done | would/could/should/might + have done | |
-| 与将来相反 | did / were / were to do / should do | would/could/should/might + do | were to do 绝无可能；should do 表万一 |
-| 错综混合 | 按从句时间定 | 按主句时间定 | 过去从句 → 现在主句 would do |
-| 含蓄虚拟（无 if） | without / with / but for / but that / but / or / or else / otherwise | 现在·将来 do；过去 have done | but for 介词+短语，but that 连词+从句 |
-| 半虚拟 | 真实部分一般过去时 | 虚拟部分 would have done | 标志词 but / or / or else / otherwise |
-| 省略倒装 | Were / Had / Should + 主语… | — | 仅 were/had/should 触发，did 不可；省 if 不留 if |
-| 情态 + have done | — | could/should/shouldn't/might/would/needn't have done | 对过去虚拟 |
-| 真实条件（对照） | 现在时（主将从现） | will/can + 动原 | 能成真，不用虚拟 |
-| even if / even though | 同 if | 同 if | 考点同 if |
+| 场景                    | if 从句                                                                | 主句                                                   | 备注                                     |
+| --------------------- | -------------------------------------------------------------------- | ---------------------------------------------------- | -------------------------------------- |
+| 与现在相反                 | did / were                                                           | would/could/should/might + do                        |                                        |
+| 与过去相反                 | had done                                                             | would/could/should/might + have done                 |                                        |
+| 与将来相反                 | did / were / were to do / should do                                  | would/could/should/might + do                        | were to do 绝无可能；should do 表万一          |
+| 错综混合                  | 按从句时间定                                                               | 按主句时间定                                               | 过去从句 → 现在主句 would do                   |
+| 含蓄虚拟（无 if）            | without / with / but for / but that / but / or / or else / otherwise | 现在·将来 do；过去 have done                                | but for 介词+短语，but that 连词+从句           |
+| 半虚拟                   | 真实部分一般过去时                                                            | 虚拟部分 would have done                                 | 标志词 but / or / or else / otherwise     |
+| 省略倒装                  | Were / Had / Should + 主语…                                            | —                                                    | 仅 were/had/should 触发，did 不可；省 if 不留 if |
+| 情态 + have done        | —                                                                    | could/should/shouldn't/might/would/needn't have done | 对过去虚拟                                  |
+| 真实条件（对照）              | 现在时（主将从现）                                                            | will/can + 动原                                        | 能成真，不用虚拟                               |
+| even if / even though | 同 if                                                                 | 同 if                                                 | 考点同 if                                 |
 
 ### 2.1 判断入口：真实条件 vs 虚拟条件
 **if 虚拟条件句**
