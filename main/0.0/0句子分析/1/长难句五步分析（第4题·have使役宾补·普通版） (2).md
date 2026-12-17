@@ -9,7 +9,8 @@ They are going to have the serviceman ________ an air-conditioner in the office 
 
 
 **理解** 
-谓语是：
+谓语是：()
+the serviceman是句子的什么成分？
 
 
 **答案**  ：A
