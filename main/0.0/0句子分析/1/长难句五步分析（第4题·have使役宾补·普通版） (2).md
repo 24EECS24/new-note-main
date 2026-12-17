@@ -8,6 +8,10 @@ They are going to have the serviceman ________ an air-conditioner in the office 
 - D. installed
 
 
+**单词** 
+
+
+
 **理解** 
 
 - 谓语是：()
