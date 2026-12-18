@@ -6,5 +6,7 @@
   "theme": "moonstone",
   "interfaceFontFamily": "Comic Sans MS",
   "showRibbon": true,
-  "enabledCssSnippets": []
+  "enabledCssSnippets": [
+    "callout-transparent"
+  ]
 }
