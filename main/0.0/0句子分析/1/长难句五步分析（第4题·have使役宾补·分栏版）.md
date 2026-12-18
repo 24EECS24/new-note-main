@@ -9,7 +9,19 @@ They are going to have the serviceman ________ an air-conditioner in the office 
 - C. to be installed
 - D. installed
 
+**单词** 
 
+install（）
+
+air-conditioner（）
+
+
+**理解** 
+
+- 谓语是：()
+- the serviceman是句子的什么成分？
+- 仅仅是说非谓语哪三个使役动词（），后接不定式作宾补时规定（）？
+- 什么（）动词和这3个使役动词一样？说出几个这些动词（）
 
 
 ?
@@ -22,6 +34,21 @@ flexGrow=20
 **答案**  ：A
 
 判定核心：have 在此是使役动词，宾语 the serviceman 是人，后面的动作 install 由这个人主动发出，用 have + 宾语 + 动词原形（省略 to 的不定式）作宾补，即 have sb do sth，故选 install。若宾语是被做的事物，才用 have + 宾语 + done。
+
+**单词** 
+
+install（安装）
+
+air-conditioner（空调）
+
+**理解** 
+
+- 谓语是：( be going to do)
+- the serviceman是句子的宾语
+- 仅仅是说make / let / have 这三个使役动词，后接非谓语不定式作宾补时规定省略 to
+- 感官动词see, hear, watch, notice, observe, feel, listen to, look at动词和这3个使役动词一样，后接不定式作宾补时规定省略 to
+
+
 
 **解析** 
 
