@@ -90,3 +90,6 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 补充：lest、for fear that、in case 后从句虚拟用 should + 动词原形，should 可省；与 suggest、demand、order 等后宾语从句的 (should) + 原形同属 should 型虚拟，只是所处从句类型不同（目的状语从句 vs 名词性从句）。规则来源说明：Lecture L14 目的从句只列了 so that、in order that，L15 讲了建议命令要求类的 (should) 虚拟，但未单列 lest 目的从句；这一条由克隆库 [[虚拟语气]]、[[引导状语从句的连词]]、[[03 目的、结果与方式状语从句]] 和 githoldder [[306-虚拟语气]] 补齐。
 
+
+
+
