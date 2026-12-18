@@ -10,8 +10,9 @@ More and more people begin to realize that it is about time the government _____
 
 **单词** 
 
+realize()
 
-further
+further()
 
 
 **答案**  ：D
