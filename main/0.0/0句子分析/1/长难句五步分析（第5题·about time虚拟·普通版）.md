@@ -12,7 +12,7 @@ More and more people begin to realize that it is about time the government _____
 
 realize(知道，意识到)
 
-further(进一步)
+further(更远的，进一步的)
 
 
 **答案**  ：D
