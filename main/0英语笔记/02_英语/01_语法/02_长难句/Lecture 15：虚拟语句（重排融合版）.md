@@ -358,6 +358,9 @@ date: 2024-03-20
 | 名词 / 同根词型 | suggestion / advice / decision / motion / proposal / recommendation / desire / demand / requirement / order / necessity / request / resolution / pray / preference；同根词 词根+词缀 | 同上 | 表从 / 同位从 / 主从 / 宾从 |
 | 目的状语 | lest / in case / for fear that（以免 / 以防 / 恐怕） | (should) + 动原 | 目的状语从句 |
 
+
+
+
 + 主句中有**建议、命令、要求**的，从句就需要使用虚拟；
   + 不管是名词、动词、还是形容词，是要是表示建议、命令、要求，就需要使用虚拟；
 + 名词性从句包括四种：
