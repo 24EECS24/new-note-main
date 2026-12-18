@@ -17,6 +17,11 @@ bandits()
 
 判定核心：lest 引导目的状语从句，意为“以免、唯恐”，从句谓语用 should + 动词原形（should 可省略）；本句从句是被动，即 (should) be attacked，省略 should 后只剩 be attacked，故选 A。lest 从句不用过去式 were attacked，不用 must，也不用 would。
 
+**单词** 
+
+bandits(强盗，土匪)
+
+
 **解析** 
 
 *第一步：找谓语动词* 
