@@ -10,9 +10,9 @@ More and more people begin to realize that it is about time the government _____
 
 **单词** 
 
-realize()
+realize(知道，意识到)
 
-further()
+further(进一步)
 
 
 **答案**  ：D
