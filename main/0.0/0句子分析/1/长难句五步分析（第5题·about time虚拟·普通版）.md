@@ -10,18 +10,24 @@ More and more people begin to realize that it is about time the government _____
 
 **单词** 
 
-realize(知道，意识到)
+realize( )
 
-further(更远的，进一步的)
+further( )
 
-pollution(污染)
+pollution( )
 
 **答案**  ：D
 
 判定核心：`it is (high/about) time (that) ...` 是固定虚拟句型，其后从句的谓语动词用过去式（或 should + 动词原形，should 不可省略）；本题选项中没有 should take，只有过去式 took，故选 took。从句表“早该做某事了”，是与现在事实相反的虚拟，不用陈述语气的 takes、is taking，也不用情态动词 must take。
 
 
+**单词** 
 
+realize(知道，意识到)
+
+further(更远的，进一步的)
+
+pollution(污染)
 
 
 **解析** 
