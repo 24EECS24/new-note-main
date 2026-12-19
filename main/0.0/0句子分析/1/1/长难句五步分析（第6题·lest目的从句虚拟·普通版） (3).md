@@ -19,7 +19,7 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 句中动词形态盘点：
 
-- <span style="background-color:#e8fbe8">crossing</span>：非谓语，现在分词；句子已有谓语 had，它不再作谓语。它来自 while 状语从句的省略形式（= While they were crossing），“连词 + 现在分词”作状语这一省略写法本地 L10/L14 未单列，属外部语法知识；分词本身按 L10 非谓语 doing 理解。链接：[[Lecture 10：非谓语动词]]、[[Lecture 14：状语从句]]
+- <span style="background-color:#e8fbe8">crossing</span>：非谓语，现在分词；句子已有谓语 had，它不再作谓语。它来自 while 状语从句的省略形式（= While they were crossing）：从句主语 they 与主句主语 all the men 一致、从句谓语含 be，省略“主语 + be”后保留现在分词 doing，省略条件与分词转换见克隆库《状语从句的主语和主句主语一致的情况》《考点 状语从句的省略与分词转换》；分词本身按 L10 非谓语 doing 理解。链接：[[Lecture 10：非谓语动词]]、[[Lecture 14：状语从句]]、[[状语从句的主语和主句主语一致的情况]]、[[考点 状语从句的省略与分词转换]]
 - <span style="background-color:#ffe9e9">had</span>：主句谓语，一般过去时，主语 all the men。链接：[[Lecture 2：时态]]、[[Lecture 1：简单句的核心构成]]
 - <span style="background-color:#ffe9e9">________（be attacked）</span>：lest 目的状语从句的谓语，一个多词谓语，逐层组装为 should（情态助动词，此处省略）＋ be（系动词原形）＋ attacked（过去分词，被动承受）；整体形式 (should) be attacked，should 省略后只剩 be attacked。链接：[[Lecture 15：虚拟语句]]、[[Lecture 4：被动语态]]
 
@@ -28,18 +28,18 @@ While crossing the mountain areas, all the men had guns for protection lest they
 > 链接：[[Lecture 15：虚拟语句]]
 
 >[!note]- （克隆库·anti-71 / yulaoshi / githoldder）should 型虚拟与目的连词
-> 来源：anti-71《虚拟语气》《引导状语从句的连词》《2000 年阅读 Text 5 第 29 题》《2003 年阅读 Text 2 第 29 题》；yulaoshizuikeai《03 目的、结果与方式状语从句》；githoldder《306-虚拟语气》。
+> 来源：anti-71《虚拟语气》《引导状语从句的连词》《状语从句的主语和主句主语一致的情况》《2000 年阅读 Text 5 第 29 题》《2003 年阅读 Text 2 第 29 题》；yulaoshizuikeai《03 目的、结果与方式状语从句》《考点 状语从句的省略与分词转换》；githoldder《306-虚拟语气》。
 > 笔记可证实：① 目的状语从句连词有 so that、in order that、in case、for fear that、lest，lest 意为“以免、唯恐”；目的从句谓语常带 can、could、may、might、should 等情态动词。② 建议、命令、要求类动词（suggest、advise、order、demand、insist、request、urge、recommend 等）后 that 从句用 (should) + 动词原形，should 可省略、不可换成其他情态动词；被动结构为 (should) be + 过去分词，例句 The teacher gave order that the test (should) be finished before 7:30. ③ 阅读实例（anti-71 阅读篇）：lest they be thought pushing, acquisitive and vulgar（唯恐被认为急功近利、贪得无厌、庸俗不堪）；lest animal rights misinformation go unchallenged and acquire a deceptive appearance of truth（以免错误信息得不到反驳、披上欺骗性的真理外衣），可见 lest 后接动词原形或被动原形。
 > 说明：本地 Lecture 与克隆库均未单列“lest / for fear that / in case 目的状语从句虚拟”这一条目；目的从句用 should + 原形、should 可省的规则属外部语法资料补充，它与建议命令要求类同属 should 型虚拟，只是所处从句类型不同（目的状语从句 vs 名词性从句）。
-> 链接：[[虚拟语气]]、[[引导状语从句的连词]]、[[03 目的、结果与方式状语从句]]、[[306-虚拟语气]]、[[2000 年阅读 Text 5 第 29 题]]、[[2003 年阅读 Text 2 第 29 题]]
+> 链接：[[虚拟语气]]、[[引导状语从句的连词]]、[[状语从句的主语和主句主语一致的情况]]、[[03 目的、结果与方式状语从句]]、[[考点 状语从句的省略与分词转换]]、[[306-虚拟语气]]、[[2000 年阅读 Text 5 第 29 题]]、[[2003 年阅读 Text 2 第 29 题]]
 
 >[!note]- （L14）状语从句的写法与目的从句
 > 状语从句是一个句子作状语，表达描述性信息，补充说明主句；写法为从属连词 + 一个完整的陈述句；从句位置可在主句前、主句后、主句中。状语从句分九类：时间、地点、原因、结果、目的、条件、让步、比较、方式；属于哪一类，主要看前面的从属连词，从属连词是什么意思，从句就是什么类型。本句 While 引出时间状语，lest 引出目的状语从句，位于主句之后。
 > 链接：[[Lecture 14：状语从句]]
 
 >[!note]- （L10）crossing 的非谓语身份
-> 非谓语动词仍是动词，但不作为谓语存在；一个主谓宾句子只能有一个谓语，句子里还需要加动词时，新加入的动词就变成非谓语动词。非谓语一共三种 doing、done、to do；doing 动词单独出现时一定是非谓语，表主动、进行。本句 crossing 是现在分词，主动表示“人们正在翻越山区”，不是主句谓语。说明：while 后省略主语和 be 动词、保留分词这一状语从句省略写法，本地 L10 与 L14 均未单列，按外部语法知识理解；L10 只支撑分词的非谓语身份与 doing 主动进行。
-> 链接：[[Lecture 10：非谓语动词]]
+> 非谓语动词仍是动词，但不作为谓语存在；一个主谓宾句子只能有一个谓语，句子里还需要加动词时，新加入的动词就变成非谓语动词。非谓语一共三种 doing、done、to do；doing 动词单独出现时一定是非谓语，表主动、进行。本句 crossing 是现在分词，主动表示“人们正在翻越山区”，不是主句谓语。说明：while 后省略主语和 be 动词、保留分词这一写法，L10 与 L14 未单列；其省略条件与分词转换由克隆库《状语从句的主语和主句主语一致的情况》《考点 状语从句的省略与分词转换》支撑，L10 只支撑分词的非谓语身份与 doing 主动进行。
+> 链接：[[Lecture 10：非谓语动词]]、[[状语从句的主语和主句主语一致的情况]]、[[考点 状语从句的省略与分词转换]]
 
 >[!note]- （L4）被动语态构成
 > 通则：被动语态构成 be + done；done 表示被动的动作；be 用来表示被动的时间和主语的单复数，被动体现时间不改 done、而是改 be；强调动作发出者时用 be done + by 动作发出者。三步法分析被动：1. 被动的动作；2. 被动的时间；3. 主语的单复数。被动与情态结合：情态动词 + be done。本句从句主语 they 是 attacked 的承受者，“被土匪袭击”，by the local bandits 是动作发出者。特例：本句 be 是省略 should 后的动词原形，不随主语变成 were/was；被动框架仍是 be + done，时间由虚拟框架承担。
@@ -78,7 +78,7 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 补全句：<span style="background-color:#d9f0f0">While</span> crossing the mountain areas, all the men had guns for protection <span style="background-color:#d9f0f0">lest</span> they <span style="background-color:#ffe9e9">be attacked</span> by the local bandits.
 
-本句没有分裂结构，也没有平行结构；嵌套关系为：主句之后嵌套一个 lest 目的状语从句。核心考点是 lest 从句的 should 型虚拟及其被动形式，区别于 if 条件虚拟（从句 did/were、had done，主句 would/could/should/might + do）。链接：[[Lecture 15：虚拟语句]]、[[Lecture 14：状语从句]]
+本句没有分裂结构（无成对标点插入、无从句后移），也没有平行结构（无 and/but/or 并列的同词性成分）；嵌套关系为：主句之后嵌套一个 lest 目的状语从句。核心考点是 lest 从句的 should 型虚拟及其被动形式，区别于 if 条件虚拟（从句 did/were、had done，主句 would/could/should/might + do）。链接：[[Lecture 22：分裂结构]]、[[Lecture 23：嵌套结构]]、[[Lecture 24：平行结构]]、[[Lecture 15：虚拟语句]]、[[Lecture 14：状语从句]]
 
 *第五步：简化找核心* 
 
