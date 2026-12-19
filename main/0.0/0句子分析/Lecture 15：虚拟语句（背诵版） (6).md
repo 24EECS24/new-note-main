@@ -6,6 +6,8 @@ tags:
   - 背诵
 categories:
 date: 2024-03-20
+mindmap: true
+icon: lucide:mindmap-tree
 ---
 
 # 一、拿到句子，先走这四步（判断顺序）
