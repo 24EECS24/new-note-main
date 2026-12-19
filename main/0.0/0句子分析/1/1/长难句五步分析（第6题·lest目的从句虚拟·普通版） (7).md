@@ -19,9 +19,9 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 句中动词形态盘点：
 
-- crossing：现在分词，单独出现一定是非谓语，不是主句谓语；它是 While 引导的时间状语从句省略后留下的分词（还原为 While they were crossing the mountain areas）。
-- had：主句谓语，have 的过去式，一般过去时 did，及物动词。
-- 从句填空（be attacked）：从句谓语，被动形式。按多词谓语逐层组装：省略的 should（情态助动词）+ be（动词原形）+ attacked（过去分词，被动）；省略 should 后为 be attacked。
+- <span style="background-color:#e8fbe8;">crossing</span>：现在分词，单独出现一定是非谓语，不是主句谓语；它是 While 引导的时间状语从句省略后留下的分词（还原为 While they were crossing the mountain areas）。
+- <span style="background-color:#ffe9e9;">had</span>：主句谓语，have 的过去式，一般过去时 did，及物动词。
+- 从句填空（<span style="background-color:#ffe9e9;">be attacked</span>）：从句谓语，被动形式。按多词谓语逐层组装：省略的 should（情态助动词）+ be（动词原形）+ attacked（过去分词，被动）；省略 should 后为 be attacked。
 
 >[!note]- （L10）crossing 是非谓语，不作谓语
 > 非谓语动词：句子当中已经有谓语时，此时新加入的动词都是非谓语动词。非谓语动词一共三种：doing、done、to do。doing 动词单独出现时，一定是非谓语。
@@ -65,10 +65,10 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 *第二步：标点、连接词拆分* 
 
-原句：<span style="background-color:#d9f0f0;">While</span> crossing the mountain areas, all the men had guns for protection <span style="background-color:#d9f0f0;">lest</span> they ________ by the local bandits.
+原句：<span style="background-color:#d9f0f0;">While</span> <span style="background-color:#fff9e6;">crossing the mountain areas</span>, all the men had guns for protection <span style="background-color:#d9f0f0;">lest</span> <span style="background-color:#fff9e6;">they ________ by the local bandits</span>.
 
-- While：时间状语从句连词，引出被省略的时间状语从句。
-- lest：目的状语从句连词，引出目的状语从句；前后是两个主谓结构。
+- <span style="background-color:#d9f0f0;">While</span>：时间状语从句连词，引出被省略的时间状语从句。
+- <span style="background-color:#d9f0f0;">lest</span>：目的状语从句连词，引出目的状语从句；前后是两个主谓结构。
 - 句中只有一个逗号，连接词为 While、lest；按连词可把句子拆成：省略的时间状语从句（While crossing the mountain areas）+ 主句（all the men had guns for protection）+ 目的状语从句（lest they ________ by the local bandits）。
 
 >[!note]- （L14）状语从句 = 从属连词 + 完整陈述句
@@ -85,12 +85,12 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 *第三步：分析主谓* 
 
-原句：While crossing the mountain areas, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> guns for protection lest <span style="background-color:#e8f1ff;">they</span> <span style="background-color:#ffe9e9;">________</span> by the local bandits.
+原句：While crossing the mountain areas, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> <span style="background-color:#f1eaff;">guns</span> for protection lest <span style="background-color:#e8f1ff;">they</span> <span style="background-color:#ffe9e9;">________</span> by the local bandits.
 
 先找谓语动词，谓语动词前面的就是主语。
 
-- 主句：主语 all the men，谓语 had，宾语 guns；结构为 主语 + 谓语 + 宾语（及物动词 vt）。
-- 目的状语从句：主语 they（指代 all the men），谓语 be attacked（填空处）；从句主语与主句主语指同一批人。
+- 主句：主语 <span style="background-color:#e8f1ff;">all the men</span>，谓语 <span style="background-color:#ffe9e9;">had</span>，宾语 <span style="background-color:#f1eaff;">guns</span>；结构为 主语 + 谓语 + 宾语（及物动词 vt）。
+- 目的状语从句：主语 <span style="background-color:#e8f1ff;">they</span>（指代 all the men），谓语 <span style="background-color:#ffe9e9;">be attacked</span>（填空处）；从句主语与主句主语指同一批人。
 
 >[!note]- （L1）主句是 主语 + 谓语 + 宾语
 > 及物动词 vt：动作不可以由主语独立完成，涉及到其他对象；构成：1. 主语 + 谓语 + 宾语；2. 主语 + 谓语 + 双宾语（人 + 物）；3. 主语 + 谓语 + 宾语 + 补语（补语是对宾语的补充）。本句 all the men + had + guns 属主 + 谓 + 宾。
@@ -102,7 +102,7 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 *第四步：分裂、嵌套、平行分析* 
 
-原句：While crossing the mountain areas, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> guns for protection <span style="background-color:#d9f0f0;">lest</span> <span style="background-color:#fff9e6;">they ________ by the local bandits</span>.
+原句：<span style="background-color:#d9f0f0;">While</span> <span style="background-color:#fff9e6;">crossing the mountain areas</span>, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> <span style="background-color:#f1eaff;">guns</span> for protection <span style="background-color:#d9f0f0;">lest</span> <span style="background-color:#fff9e6;">they ________ by the local bandits</span>.
 
 - 分裂结构：本句没有成对标点隔出的插入语，也没有从句后移造成的分裂；两类分裂都不成立。
 - 嵌套结构：主句 all the men had guns for protection 后面嵌套一个 lest 目的状语从句；从外往里看，先看主句，再看从句。
@@ -122,10 +122,10 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 *第五步：简化找核心* 
 
-原句：While <span style="background-color:#fff1e0;">crossing the mountain areas</span>, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> <span style="background-color:#f1eaff;">guns</span> <span style="background-color:#fff1e0;">for protection</span> lest they <span style="background-color:#ffe9e9;">________</span> <span style="background-color:#fff1e0;">by the local bandits</span>.
+原句：<span style="background-color:#fff9e6;">While crossing the mountain areas</span>, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> <span style="background-color:#f1eaff;">guns</span> <span style="background-color:#fff1e0;">for protection</span> <span style="background-color:#fff9e6;">lest they ________ by the local bandits</span>.
 
-- 扩展成分：While crossing the mountain areas（时间状语）、for protection（目的介词短语）、by the local bandits（被动施动状语）都是扩展、非核心成分，简化时先去掉，不改变主干。
-- 主干：all the men had guns；lest 从句的核心是 they (should) be attacked。
+- 扩展成分：While crossing the mountain areas（时间状语从句）、for protection（目的介词短语）、lest they ________ by the local bandits（目的状语从句，含被动施动 by the local bandits）都是扩展、非核心成分，简化时先去掉，不改变主干。
+- 主干：all the men had guns；lest 目的从句整体是修饰性扩展，其内部谓语为 they (should) be attacked。
 - 非谓语作状语属扩展成分：crossing 作时间状语，简化时先去掉；作定状的非谓语是扩展成分，作主宾表才是核心成分。
 
 >[!note]- （L8）介词短语是扩展成分，for 表目的、by 引出被动发出者
@@ -145,4 +145,3 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 补充说明：本地 Lecture 笔记与已核对的克隆库（anti-71、yulaoshi、githoldder）均未单列“lest / for fear that / in case 目的状语从句用 should 型虚拟（should + 原形、可省）”这一条目；本句所依据的该条规则属外部语法资料补充。克隆库能直接支撑到的是：目的连词归类（含 lest）、建议命令要求类 (should) + 动原可省及其被动例句、状语从句省略主语 + be 的写法，以及两篇考研阅读中 lest 后接动词原形的实例。
 
-> （注：部分内容由豆包 AI 生成）
