@@ -15,7 +15,7 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 *第一步：找谓语动词* 
 
-原句：<span style="background-color:#d9f0f0;">While</span> <span style="background-color:#e8fbe8;">crossing</span> <span style="background-color:#fff1e0;">the mountain areas</span>, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> <span style="background-color:#f1eaff;">guns</span> <span style="background-color:#fff1e0;">for protection</span> <span style="background-color:#d9f0f0;">lest</span> <span style="background-color:#e8f1ff;">they</span> <span style="background-color:#ffe9e9;">________</span> <span style="background-color:#fff1e0;">by the local bandits</span>.
+原句：While <span style="background-color:#e8fbe8;">crossing</span> the mountain areas, all the men <span style="background-color:#ffe9e9;">had</span> guns for protection lest they <span style="background-color:#ffe9e9;">________</span> by the local bandits.
 
 句中动词形态盘点：
 
@@ -65,7 +65,7 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 *第二步：标点、连接词拆分* 
 
-原句：<span style="background-color:#d9f0f0;">While</span> <span style="background-color:#e8fbe8;">crossing</span> <span style="background-color:#fff1e0;">the mountain areas</span>, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> <span style="background-color:#f1eaff;">guns</span> <span style="background-color:#fff1e0;">for protection</span> <span style="background-color:#d9f0f0;">lest</span> <span style="background-color:#e8f1ff;">they</span> <span style="background-color:#ffe9e9;">________</span> <span style="background-color:#fff1e0;">by the local bandits</span>.
+原句：<span style="background-color:#d9f0f0;">While</span> crossing the mountain areas, all the men had guns for protection <span style="background-color:#d9f0f0;">lest</span> they ________ by the local bandits.
 
 - While：时间状语从句连词，引出被省略的时间状语从句。
 - lest：目的状语从句连词，引出目的状语从句；前后是两个主谓结构。
@@ -85,7 +85,7 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 *第三步：分析主谓* 
 
-原句：<span style="background-color:#d9f0f0;">While</span> <span style="background-color:#e8fbe8;">crossing</span> <span style="background-color:#fff1e0;">the mountain areas</span>, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> <span style="background-color:#f1eaff;">guns</span> <span style="background-color:#fff1e0;">for protection</span> <span style="background-color:#d9f0f0;">lest</span> <span style="background-color:#e8f1ff;">they</span> <span style="background-color:#ffe9e9;">________</span> <span style="background-color:#fff1e0;">by the local bandits</span>.
+原句：While crossing the mountain areas, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> guns for protection lest <span style="background-color:#e8f1ff;">they</span> <span style="background-color:#ffe9e9;">________</span> by the local bandits.
 
 先找谓语动词，谓语动词前面的就是主语。
 
@@ -102,7 +102,7 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 *第四步：分裂、嵌套、平行分析* 
 
-原句：<span style="background-color:#d9f0f0;">While</span> <span style="background-color:#e8fbe8;">crossing</span> <span style="background-color:#fff1e0;">the mountain areas</span>, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> <span style="background-color:#f1eaff;">guns</span> <span style="background-color:#fff1e0;">for protection</span> <span style="background-color:#d9f0f0;">lest</span> <span style="background-color:#e8f1ff;">they</span> <span style="background-color:#ffe9e9;">________</span> <span style="background-color:#fff1e0;">by the local bandits</span>.
+原句：While crossing the mountain areas, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> guns for protection <span style="background-color:#d9f0f0;">lest</span> <span style="background-color:#fff9e6;">they ________ by the local bandits</span>.
 
 - 分裂结构：本句没有成对标点隔出的插入语，也没有从句后移造成的分裂；两类分裂都不成立。
 - 嵌套结构：主句 all the men had guns for protection 后面嵌套一个 lest 目的状语从句；从外往里看，先看主句，再看从句。
@@ -122,7 +122,7 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 *第五步：简化找核心* 
 
-原句：<span style="background-color:#d9f0f0;">While</span> <span style="background-color:#e8fbe8;">crossing</span> <span style="background-color:#fff1e0;">the mountain areas</span>, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> <span style="background-color:#f1eaff;">guns</span> <span style="background-color:#fff1e0;">for protection</span> <span style="background-color:#d9f0f0;">lest</span> <span style="background-color:#e8f1ff;">they</span> <span style="background-color:#ffe9e9;">________</span> <span style="background-color:#fff1e0;">by the local bandits</span>.
+原句：While <span style="background-color:#fff1e0;">crossing the mountain areas</span>, <span style="background-color:#e8f1ff;">all the men</span> <span style="background-color:#ffe9e9;">had</span> <span style="background-color:#f1eaff;">guns</span> <span style="background-color:#fff1e0;">for protection</span> lest they <span style="background-color:#ffe9e9;">________</span> <span style="background-color:#fff1e0;">by the local bandits</span>.
 
 - 扩展成分：While crossing the mountain areas（时间状语）、for protection（目的介词短语）、by the local bandits（被动施动状语）都是扩展、非核心成分，简化时先去掉，不改变主干。
 - 主干：all the men had guns；lest 从句的核心是 they (should) be attacked。
@@ -145,3 +145,4 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 补充说明：本地 Lecture 笔记与已核对的克隆库（anti-71、yulaoshi、githoldder）均未单列“lest / for fear that / in case 目的状语从句用 should 型虚拟（should + 原形、可省）”这一条目；本句所依据的该条规则属外部语法资料补充。克隆库能直接支撑到的是：目的连词归类（含 lest）、建议命令要求类 (should) + 动原可省及其被动例句、状语从句省略主语 + be 的写法，以及两篇考研阅读中 lest 后接动词原形的实例。
 
+> （注：部分内容由豆包 AI 生成）
