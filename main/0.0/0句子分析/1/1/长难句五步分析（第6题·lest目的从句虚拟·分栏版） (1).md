@@ -9,6 +9,12 @@ While crossing the mountain areas, all the men had guns for protection lest they
 - C. must be attacked
 - D. would be attacked
 
+
+**单词** 
+
+bandits( )
+
+
 ?
 
 ````````col
@@ -20,11 +26,16 @@ flexGrow=20
 
 判定核心：lest 引导目的状语从句，意为“以免、唯恐”；目的从句按 should 型虚拟，谓语用 should + 动词原形，should 可以省略。本句从句是被动，即 (should) be attacked，省略 should 后只剩 be attacked，故选 A。lest 从句不用过去式 were attacked，不用 must，也不用 would。
 
+**单词** 
+
+bandits(强盗，土匪)
+
+
 **解析** 
 
 *第一步：找谓语动词* 
 
-原句：While <span style="background-color:#e8fbe8;">crossing</span> the mountain areas, all the men <span style="background-color:#ffe9e9;">had</span> guns for protection lest they <span style="background-color:#ffe9e9;">________ </span> by the local bandits.
+原句：While <span style="background-color:#e8fbe8;">crossing</span> the mountain areas, all the men <span style="background-color:#ffe9e9;">had</span> guns for protection lest they <span style="background-color:#ffe9e9;">________</span> by the local bandits.
 
 句中动词形态盘点：
 
@@ -170,4 +181,3 @@ flexGrow=1
 
 zzzz
 
-> （注：部分内容由豆包 AI 生成）
