@@ -145,3 +145,4 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 补充说明：本地 Lecture 笔记与已核对的克隆库（anti-71、yulaoshi、githoldder）均未单列“lest / for fear that / in case 目的状语从句用 should 型虚拟（should + 原形、可省）”这一条目；本句所依据的该条规则属外部语法资料补充。克隆库能直接支撑到的是：目的连词归类（含 lest）、建议命令要求类 (should) + 动原可省及其被动例句、状语从句省略主语 + be 的写法，以及两篇考研阅读中 lest 后接动词原形的实例。
 
+> （注：部分内容由豆包 AI 生成）
