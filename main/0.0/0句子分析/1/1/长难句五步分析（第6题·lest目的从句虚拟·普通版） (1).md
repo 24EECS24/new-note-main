@@ -19,7 +19,7 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 句中动词形态盘点：
 
-- <span style="background-color:#e8fbe8">crossing</span>：非谓语，现在分词；句子已有谓语 had，它不再作谓语。它来自 while 状语从句的省略形式（= While they were crossing），“连词 + 现在分词”作状语这一省略写法本地 L10/L14 未单列，属外部语法知识；分词本身按 L10 非谓语 doing 理解。链接：[[Lecture 10：非谓语动词]]、[[Lecture 14：状语从句]]
+- <span style="background-color:#e8fbe8">crossing</span>：非谓语，现在分词；句子已有谓语 had，它不再作谓语。它来自 while 状语从句的省略形式（= While they were crossing），“连词 + 现在分词”作状语这一省略写法本地 L10/L14 未单列，属外部语法知识；分词本身按 L10 非谓语 doing 理解。链接：[[Lecture 10：非谓语动词]]、[[Lecture 14：状语从句]] 
 - <span style="background-color:#ffe9e9">had</span>：主句谓语，一般过去时，主语 all the men。链接：[[Lecture 2：时态]]、[[Lecture 1：简单句的核心构成]]
 - <span style="background-color:#ffe9e9">________（be attacked）</span>：lest 目的状语从句的谓语，被动虚拟，形式为 (should) be attacked；should 省略后用 be + 过去分词。链接：[[Lecture 15：虚拟语句]]、[[Lecture 4：被动语态]]
 
@@ -72,7 +72,7 @@ While crossing the mountain areas, all the men had guns for protection lest they
 - 主句：主语 <span style="background-color:#e8f1ff">all the men</span> ＋ 谓语 <span style="background-color:#ffe9e9">had</span> ＋ 宾语 <span style="background-color:#f1eaff">guns</span>。
 - lest 目的从句：主语 <span style="background-color:#e8f1ff">they</span> ＋ 谓语 <span style="background-color:#ffe9e9">be attacked</span>（被动虚拟）。
 
-从句主语 they 指代主句的 all the men，是 attacked 的承受者，they be attacked 构成主谓被动关系；by the local bandits 是施动状语，不占主谓位置。链接：[[Lecture 20：断开长难句之分析主谓]]、[[Lecture 1：简单句的核心构成]]
+从句主语 they 指代主句的 all the men，是 attacked 的承受者，they be attacked 构成主谓被动关系；by the local bandits 是施动状语，不占主谓位置。链接：[[Lecture 20：断开长难句之分析主谓]]、[[Lecture 1：简单句的核心构成]] 
 
 *第四步：分裂、嵌套、平行* 
 
