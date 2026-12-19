@@ -343,7 +343,7 @@ date: 2024-03-20
 1. You **should have told** me earlier. （简单 - 你本应该早告诉我的）
 2. She **could have won** the competition if she **had practiced** more consistently. （中等 - 本可以赢）
 3. The environmental damage **could have been prevented** if the company **had adhered** to the regulations, the inspectors **should have identified** the violations during their routine checks, and the local authorities **might have taken** decisive action sooner **had** they not been influenced by political considerations that **should not have played** any role in the decision-making process. （复杂 - 多种虚拟表达）
-`111`
+`111` 
 ## 三、that 从句虚拟（建议 / 命令 / 要求）
 
 **本章汇总** 
