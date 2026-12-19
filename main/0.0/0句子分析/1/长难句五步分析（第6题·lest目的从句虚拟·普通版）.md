@@ -9,7 +9,7 @@ While crossing the mountain areas, all the men had guns for protection lest they
 
 **单词** 
 
-bandits(强盗，土匪)
+bandits( )
 
 
 
