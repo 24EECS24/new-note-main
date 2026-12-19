@@ -13,7 +13,6 @@
   "Editor@@h3-color-select": "h3-color-designated",
   "Editor@@text-highlight-bg@@light": "#C9E6C9",
   "Editor@@text-highlight-bg@@dark": "#371936",
-  "Editor@@callout-style-select": "callout-style-customize",
   "Editor@@callout-title-color@@light": "#NANNANNAN",
   "Editor@@callout-content-background@@light": "#00000000",
   "Editor@@inline-code-normal@@light": "#515151"
