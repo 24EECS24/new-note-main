@@ -141,4 +141,3 @@ The manager promised to keep me ________ of how our business was going on.
 
 补充：keep 与 have、make、leave、感官动词同属可接分词宾补的动词；判断 doing 还是 done，看宾语与宾补动作是主动还是被动——主动进行用 doing，被动承受用 done。promise 后接不定式 to do 作宾语；how 从句作介词 of 的宾语。规则来源说明：分词宾补按主被动选 doing/done 这一条，Lecture L10 列了分词作宾补与 keep/leave 例，具体 SVOC 动词清单与宾补判断由克隆库《宾补动词》《分词》《非谓语的五大难点》《如何区分主谓宾宾和主谓宾宾补》《201-五大基本句型》《203-宾语从句》补齐。
 
-> （注：部分内容由豆包 AI 生成）
