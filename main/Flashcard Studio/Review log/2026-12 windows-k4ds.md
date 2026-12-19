@@ -59,3 +59,4 @@ Review history written by Flashcard Studio. One JSON object per line. Do not edi
 {"t":1797668770933,"c":"95n2jw","r":2,"k":1,"ivl":82,"li":25,"s":78.53,"d":4.01,"ms":60000,"dk":"flashcards/微分/导数","f":"0/微分/导数(select).md"}
 {"t":1797669824649,"c":"ehg042","r":2,"k":1,"ivl":81,"li":27,"s":78.53,"d":4.01,"ms":60000,"dk":"flashcards/微分/导数","f":"0/微分/导数(select).md"}
 {"t":1797670265509,"c":"hrvccy","r":2,"k":1,"ivl":35,"li":14,"s":38.8,"d":6.45,"ms":60000,"dk":"flashcards/微分/导数","f":"0/微分/导数(select).md"}
+{"t":1797670479197,"c":"elo88x","r":1,"k":1,"ivl":0.0069,"li":7,"s":1.47,"d":8.67,"ms":60000,"dk":"flashcards/微分/导数","f":"0/微分/导数(select).md"}
