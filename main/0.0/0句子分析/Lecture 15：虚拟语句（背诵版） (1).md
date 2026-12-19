@@ -1,0 +1,252 @@
+---
+title: Lecture 15：虚拟语句（背诵版）
+tags:
+  - 英语
+  - 语法
+  - 背诵
+categories:
+date: 2024-03-20
+---
+
+# 一、拿到句子，先走这四步（判断顺序）
+
+不要背一堆场景，按下面顺序一步步套，规则就不会互相打架：
+
+**第一步：要不要用虚拟？**
+- 句子陈述事实、或事情可能成真 → 真实语气，**不虚拟**：从句现在时，主句 will/can + 动原。
+- 句子是反话、假设、没实现的愿望、不可能的情况 → 进虚拟。
+
+**第二步：属于哪套形式？看触发标志**
+- 标志是 if、wish / If only、as if / as though、would rather、It is time → **倒时态套**（第三章）。
+- 标志是建议 / 命令 / 要求词，或 lest / in case / for fear that → **用原形套**（第四章）。
+
+**第三步：倒时态套，按时间定档**
+- 现在 → 从句过去式 did / were；过去 → 从句 had done；将来 → 从句过去式 / were to do / should do。
+- if 条件句主句一起倒；固定句式只倒从句，主句不变。
+
+**第四步：用原形套**
+- 从句 (should) + 动词原形；被动 (should) be done；should 可省，不可换其他情态动词。
+
+---
+
+# 二、两套形式 × 四个位置（主干地图）
+
+整个虚拟语气只有两套做法，用在四个位置：
+
+| 做法 | 怎么变 | 用在哪 | 从句 | 主句 |
+| ---- | ---- | ---- | ---- | ---- |
+| ① 倒时态（过去型） | 动词往过去倒一格 | if 条件句 | 倒时态 | 倒时态 |
+| ① 倒时态（过去型） | 动词往过去倒一格 | 固定句式：wish / as if / would rather / It is time | 倒时态 | 不变 |
+| ② 用原形（should do 型） | (should) + 动原 | that 从句（建议 / 命令 / 要求） | (should) 动原 | 不变 |
+| ② 用原形（should do 型） | (should) + 动原 | 目的状语：lest / in case / for fear that | (should) 动原 | 不变 |
+
+**为什么倒时态**：假设句不在真实时间线上，把动词往过去挪一格，就是"这是假的"的标记。现在倒成过去式，过去倒成过去完成时，将来倒法同现在。
+
+**为什么用原形**：建议 / 命令 / 要求说的是"应当怎么做"，不是陈述既成事实，所以不随时间变位，直接原形，should 只是可省的标记。
+
+---
+
+# 三、第一套：倒时态
+
+## 3.1 if 条件句（从句、主句都倒）
+
+### 核心三档（每行一组）
+
+| 与什么事实相反 | 从句填 | 主句填 |
+| ---- | ---- | ---- |
+| 现在 | did / were | would/could/should/might + do |
+| 过去 | had done | would/could/should/might + have done |
+| 将来 | did / were / were to do / should do | would/could/should/might + do |
+
+- 主句四词按词义选：**would** 将要 / 会；**could** 能够；**should** 应该；**might** 可能。
+- 将来从句两种特殊形式：**were to do** 绝无可能；**should do** 不太可能、万一实现、表希望实现。
+- 判定入口：谁跟在 if 后面，谁就是从句，另一半是主句。
+
+> 印证：If I were you, I would accept the offer.
+> 印证：If I had known the truth, I would have told you.
+> 印证：If it should rain tomorrow, we would stay home.
+
+### 真实条件 vs 虚拟条件（最容易先分清）
+
+| | 从句 | 主句 | 何时用 |
+| ---- | ---- | ---- | ---- |
+| 真实条件 | 现在时 do/be | will/can + 动原 | 事情可能成真 |
+| 虚拟条件 | 退一步时态 | 退一步时态 | 事情不能成真 |
+
+引导词 if / as long as / when 在真实条件里都走主将从现。原因：引导词本身已带不确定性，从句用事实语气，不再叠加"情态动词 + 动词原形"，否则重复交代。
+
+### if 的变体（都不是新规则，仍套上面三档）
+
+**混合虚拟**：主从句时间不一致，各按各的时间倒各自那一步。
+> 印证：If I had taken your advice（过去）, I would be successful now（现在）.
+
+**含蓄虚拟**：句子里没写 if，但 without / with / but for / but that / but / or / or else / otherwise 本身带出假设条件，整体当虚拟条件句，按时间选主句形式。
+- 区分：but for 是介词 + 词 / 短语；but that 是连词 + 从句。
+> 印证：Without your help, I wouldn't have passed the exam. = If you hadn't helped me, I wouldn't have passed.
+
+**半虚拟**：并列句，一半真实、一半虚拟。真实部分一般过去时，虚拟部分 would have done。标志 but、or、or else、otherwise。
+> 印证：I didn't have enough money, or I would have bought the house.
+> 印证：I could have bought the house, but I didn't have enough money.
+
+**省略 if 与倒装**：省 if 后，把 Were / Had / Should 提到主语前，其余语序不变。
+
+| 正常语序 | 倒装语序 |
+| ---- | ---- |
+| If I were you, I would go. | Were I you, I would go. |
+| If you had studied, you would have passed. | Had you studied, you would have passed. |
+| If it should rain, we will stay. | Should it rain, we will stay. |
+| If I were to fail, I would try again. | Were I to fail, I would try again. |
+
+要点：只有 were / had / should 能触发倒装，did 不可；省 if 后不再写 if；倒装更正式书面。
+
+**情态动词 + have done**：针对"过去本来怎样、但实际没怎样"的假设评价，配 have done。
+
+| 结构 | 含义 |
+| ---- | ---- |
+| could have done | 本可以做（但没做） |
+| should have done | 本应该做（但没做） |
+| shouldn't have done | 本不应该做（但做了） |
+| might have done | 本可能做了（推测） |
+| would have done | 本会做（但没做） |
+| needn't have done | 本没必要做（但做了） |
+
+### even if / even though（即使）
+
+时态形式与 if 完全一致，考点同 if。
+
+## 3.2 固定句式（只倒从句，主句不变）
+
+四组本质都是倒时态，区别只在各有哪几档。
+
+| 句式 | 现在 / 将来 | 过去 | 备注 |
+| ---- | ---- | ---- | ---- |
+| wish / If only | 现在 did / were；将来 would/could + 动原 | had done | If only 语气更强；hope 能实现=真实，wish 不能=虚拟 |
+| as if / as though | 过去式（be 用 were） | had done | 无将来档 |
+| would rather / would sooner | 现在 / 将来 过去式（be 用 were） | had done | 不接从句：would rather do than do |
+| It is/was (high/about) time | 过去式 / should + 动原（should 不可省） | was 档 had done | time 前无序数词；有序数词考完成时；无从句用 to do |
+
+**wish / If only**：现在 did / were；过去 had done；将来 would/could + 动原。hope 能实现走真实，wish 不能实现走虚拟，不混用。
+> 印证：I wish I were taller. / If only I had studied harder. / I wish the rain would stop.
+
+**as if / as though**：现在 → 过去式；过去 → had done；没有将来档。后接与事实不符的情况才用虚拟。
+> 印证：He acts as if he knew everything. / She looks as though she had seen a ghost.
+
+**would rather / would sooner**：现在 / 将来 → 过去式；过去 → had done；答案不是过去完成时，就是一般过去时。不接从句时考省略 to 的不定式：would rather do than do。
+> 印证：I'd rather you kept quiet. / I'd rather you hadn't told him.
+
+**It is/was (high/about) time**：现在（is）→ 过去式 / should + 动原（should 不可省）；过去（was）→ had done。前提：time 前没有序数词；time 后无从句用 to do sth.；有序数词考完成时，没有序数词考过去型虚拟。
+> 印证：It's high time we solved the problem. / It was high time that he had gone to school.
+
+---
+
+# 四、第二套：用原形（should do 型）
+
+## 4.1 that 从句（主句有建议 / 命令 / 要求含义）
+
+- 主动：**(should) + 动词原形**；被动：**(should) be done**；should 可省略，不可换其他情态动词。
+- 适用从句：宾语从句、表语从句、主语从句、同位语从句。
+- 触发词分动词、形容词、名词同根词三类，从句形式完全一样。
+
+### 动词型（口诀：一坚持、二命令、四建议、四要求）
+
+| 分类 | 动词 |
+| ---- | ---- |
+| 一坚持 | insist |
+| 二命令 | order, command |
+| 四建议 | advise, consider, suggest, recommend |
+| 四要求 | require, request, demand, desire / ask |
+| 其他同类 | propose, urge, arrange, decide, determine, intend, move, prefer, direct, argue |
+
+> 印证：He suggests we (should) start early.
+> 印证：The committee demanded that the company (should) immediately cease all operations.
+
+### 形容词型（It is + adj. + that）
+
+- 表示"有必要的"形容词修饰 that 从句时，从句用 (should) + 动原。
+- 触发词：necessary, important, essential, urgent, desirable, recommendable, advisable, crucial, strange, natural, significant, vital, imperative, preferable, insistent, possible, probable, suggestive, appropriate, best, better, keen, ridiculous。
+- 近义归并：important = necessary = essential = significant = vital = crucial = imperative。
+
+> 印证：It's necessary we (should) prepare.
+
+### 名词 / 同根词型
+
+上述动词的名词、同根词引出的从句，同样用 (should) + 动原。
+- 名词：suggestion, advice, decision, motion, proposal, recommendation, desire, demand, requirement, order, necessity, request, resolution, pray, preference。
+- 同根词：词根相同、词缀不同，如 suggest — suggested — suggestion — suggestive。
+
+> 印证：My advice is that he (should) go abroad.
+> 印证：It is demanded that everyone (should) be present on time.
+
+### 三种拓展句型（结构变了，从句仍是 (should) 动原）
+
+1. **It is/was of + 抽象名词 + that**：形容词 = of + 抽象名词。important = of importance；necessary = of necessity；significant = of significance；probable = of probability；possible = of possibility；urgent = of urgency。
+   - 印证：It is of great importance that he learn English well.
+2. **动词 + it + adj. + that 宾语从句**：think it important that…
+   - 印证：I think it very important that we learn English well.
+3. **It is/was + done + that 主语从句**：过去分词表命令、请求、要求、愿望、建议。desired, demanded, ordered, requested, suggested, recommended, required。
+   - 印证：It is requested that everyone (should) be present on time.
+
+## 4.2 目的状语：lest / in case / for fear that
+
+| 连词 | 从句形式 |
+| ---- | ---- |
+| lest（以免） | (should) + 动原 |
+| for fear that（恐怕） | should / may / might + 动原 |
+| in case（以防） | 陈述语气，或 (should) + 动原 |
+
+> 印证：He studied hard lest he (should) fail in the exam.
+> 印证：He studies hard in case he (should) fail in the exam.
+
+---
+
+# 五、容易打架的几对，并排分清
+
+| 容易混 | 区别 |
+| ---- | ---- |
+| 真实 if / 虚拟 if | 能成真走真实条件（主将从现，不倒时态）；不能成才走虚拟三档 |
+| 含蓄虚拟 / 半虚拟 | 含蓄：无 if，标志词带出整个假设条件，主句整体虚拟；半虚拟：并列两句，前一句真实（一般过去时）、后一句虚拟（would have done） |
+| wish / as if / would rather | 都只倒从句；wish 有将来档（would/could do）；as if 无将来档；would rather 答案不是过去式就是 had done |
+| that 从句 / 目的状语 | 都用原形；that 跟建议命令要求词；目的状语跟 lest / in case / for fear that |
+| 倒装 were/had/should / did | 只有 were / had / should 能提前，did 不能；省 if 后不再写 if |
+
+---
+
+# 六、必背易错
+
+1. **be 动词所有人称都用 were**，不用 was：If I were you…（正确）；~~If I was you…~~（非正式可接受，语法上不规范）。
+2. **suggest 辨义**：表"建议"用虚拟；表"暗示 / 表明"不用虚拟。
+   - He suggested that we (should) leave early.（建议 - 虚拟）
+   - His expression suggested that he was angry.（暗示 - 非虚拟）
+3. **真实条件句不虚拟**：能成真的用主将从现，不要套退一步时态。
+4. **should 可否省**：that 从句里可省；It is time 结构里不可省。
+
+---
+
+# 七、一页速查总表
+
+| 大类 | 场景 / 触发 | 从句形式 | 主句形式 |
+| ---- | ---- | ---- | ---- |
+| if 条件句 | 与现在相反 | did / were | would/could/should/might + do |
+| if 条件句 | 与过去相反 | had done | would/could/should/might + have done |
+| if 条件句 | 与将来相反 | did / were / were to do / should do | would/could/should/might + do |
+| if 条件句 | 错综混合 | 按从句时间 | 按主句时间 |
+| if 条件句 | 含蓄虚拟（无 if） | without / with / but for / but that / but / or / or else / otherwise | 现在·将来 do；过去 have done |
+| if 条件句 | 半虚拟 | 真实部分一般过去时 | 虚拟部分 would have done |
+| that 从句 | 动词型（建议/命令/要求） | (should) + 动原；被动 (should) be done | — |
+| that 从句 | 形容词型 It is adj. that | (should) + 动原 | — |
+| that 从句 | 拓展：of+抽象名词 / 动词+it+adj+that / It is done+that | (should) + 动原 | — |
+| that 从句 | 名词·同根词型 | (should) + 动原 | — |
+| that 从句 | 目的状语 lest / in case / for fear that | (should) + 动原 | — |
+| 固定句式 | wish / If only | 现在 did/were；将来 would/could + 动原；过去 had done | — |
+| 固定句式 | as if / as though | 现在过去式；过去 had done | — |
+| 固定句式 | would rather / would sooner | 现在/将来过去式；过去 had done | — |
+| 固定句式 | It is/was (high/about) time | 过去式 / should+动原；was 档 had done | — |
+
+## 关联知识点
+
+- [[经验-情态动词]] - could/should/might + have done 的用法
+- [[经验-倒装句]] - 虚拟条件句省略 if 后的倒装
+- [[经验-状语从句]] - if 引导的条件状语从句（真实 vs. 虚拟）
+- [[经验-宾语从句]] - suggest/recommend 后的虚拟宾语从句
+
+> （注：部分内容由豆包 AI 生成）
