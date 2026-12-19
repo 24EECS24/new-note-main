@@ -65,3 +65,4 @@ Review history written by Flashcard Studio. One JSON object per line. Do not edi
 {"t":1797672057601,"c":"u1grj6","r":2,"k":1,"ivl":49,"li":15,"s":49.14,"d":6.01,"ms":43482,"dk":"flashcards/微分/导数","f":"0/微分/导数(select).md"}
 {"t":1797672113895,"c":"24s2rb","r":3,"k":2,"ivl":2,"li":0,"s":1.75,"d":8.56,"ms":56120,"dk":"flashcards/微分/导数","f":"0/微分/导数(select).md"}
 {"t":1797672873655,"c":"ucf4ns","r":1,"k":1,"ivl":0.0069,"li":10,"s":1.68,"d":7.03,"ms":60000,"dk":"flashcards/微分/微分的计算","f":"0/微分/微分的计算(select).md"}
+{"t":1797672954785,"c":"s2f2ft","r":2,"k":1,"ivl":48,"li":10,"s":50.08,"d":4.01,"ms":60000,"dk":"flashcards/微分/微分的计算","f":"0/微分/微分的计算(select).md"}
