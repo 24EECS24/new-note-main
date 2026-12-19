@@ -1,14 +1,3 @@
----
-title: Lecture 15：虚拟语句（背诵版）
-tags:
-  - 英语
-  - 语法
-  - 背诵
-categories:
-date: 2024-03-20
-mindmap: true
-icon: lucide:mindmap-tree
----
 
 # 一、拿到句子，先走这四步（判断顺序）
 
